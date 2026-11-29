@@ -3,8 +3,6 @@ body{overflow-x:clip;background:var(--bg);color:var(--ink);font-family:Arial,Hel
 .brand .tick{width:26px;height:26px;border:2px solid var(--amber);border-radius:6px;position:relative;flex:none}
 nav ul{display:flex;gap:22px;list-style:none;font-size:.92rem}
 nav ul a{text-decoration:none;color:var(--muted)}
-.btn{display:inline-block;background:var(--amber);color:#141414;font-weight:600;padding:12px 26px;border-radius:999px;text-decoration:none;font-size:.95rem;border:none;cursor:pointer}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 header{padding:110px 0 84px;position:relative;overflow:hidden}
 header::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 70% 0%,rgba(255,255,255,.09),transparent 65%);pointer-events:none}
 h1{font-family:'Arial Black','Archivo Black',Arial,sans-serif;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;font-weight:700;letter-spacing:-.02em;max-width:18ch}
@@ -24,9 +22,6 @@ nav .btn{padding:9px 18px;font-size:.88rem;margin-left:auto;white-space:nowrap}
 .brand{font-size:1.05rem}
 header{padding:64px 0 56px}
 }
-.btn{border-radius:4px;letter-spacing:.01em}
-.btn:hover{background:#e6e6e9}
-.btn.ghost:hover{background:rgba(255,255,255,.08)}
 header{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:54px 54px}
 .brand .tick{border-radius:2px}
 .card{border-radius:var(--radius)}

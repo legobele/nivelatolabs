@@ -1,3 +1,9 @@
+/* buttons: single source of truth. flat red slabs, italic display caps */
+.btn{display:inline-block;background:var(--nl-red);color:#fff;border:2px solid var(--nl-ink);border-radius:0;box-shadow:none;font-family:var(--nl-display);font-style:italic;font-weight:600;font-size:.95rem;text-transform:uppercase;letter-spacing:.01em;padding:12px 26px;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--nl-ink);color:var(--nl-paper)}
+.btn.ghost{background:transparent;color:var(--nl-ink);border:2px solid var(--nl-ink)}
+.btn.ghost:hover{background:var(--nl-yellow);color:var(--nl-ink)}
+.btn.small{padding:9px 20px;font-size:.85rem}
 /* shared foundation: rules common to the page families */
 *{margin:0;padding:0;box-sizing:border-box}
 a{color:inherit}

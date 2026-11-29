@@ -6,11 +6,6 @@ body{background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-seri
 nav ul{display:flex;gap:15px;list-style:none;font-size:.85rem}
 nav ul a{text-decoration:none;color:var(--muted);transition:color .2s;white-space:nowrap}
 nav ul a:hover{color:var(--ink)}
-.btn{display:inline-block;background:var(--amber);color:#141414;font-weight:600;padding:12px 26px;border-radius:999px;text-decoration:none;font-size:.95rem;transition:transform .15s,box-shadow .15s;border:none;cursor:pointer}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,255,255,.35)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.ghost:hover{box-shadow:none;border-color:var(--amber)}
-.btn.small{padding:9px 20px;font-size:.85rem}
 .login-link{font-size:.9rem;color:var(--muted);text-decoration:none;margin-right:11px;transition:color .2s;white-space:nowrap}
 .login-link:hover{color:var(--ink)}
 .nav-actions{display:flex;align-items:center;flex:none}

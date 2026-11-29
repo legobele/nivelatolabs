@@ -134,24 +134,6 @@ body[data-hero="photo"] header h1 .laser{
   .nl-block:nth-child(1),.nl-block:nth-child(2){border-bottom:3px solid var(--nl-ink)}
 }
 
-/* buttons: flat red slabs, italic display caps */
-.btn{
-  background:var(--nl-red) !important;
-  color:#fff !important;
-  border:2px solid var(--nl-ink) !important;
-  font-family:var(--nl-display) !important;
-  font-style:italic !important;
-  text-transform:uppercase;
-  letter-spacing:.01em;
-}
-.btn:hover{background:var(--nl-ink) !important;color:var(--nl-paper) !important}
-.btn.ghost{
-  background:transparent !important;
-  color:var(--nl-ink) !important;
-  border:2px solid var(--nl-ink) !important;
-}
-.btn.ghost:hover{background:var(--nl-yellow) !important;color:var(--nl-ink) !important}
-
 /* nav lockup */
 .variant-wordmark{
   font-family:var(--nl-display) !important;
