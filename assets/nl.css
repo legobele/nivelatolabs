@@ -71,11 +71,28 @@ input,textarea,select,table,th,td{
   -webkit-backdrop-filter:none !important;
 }
 nav{
+  position:sticky;top:0;margin:0 !important;
   background:var(--nl-paper) !important;
   background-image:none !important;
+  border:0 !important;
   border-bottom:3px solid var(--nl-ink) !important;
 }
 .variant-nav::before{display:none !important}
+
+/* desktop inline nav chips (mock composition); hamburger only on small screens */
+.nl-navlinks{display:flex;align-items:center;gap:6px;margin-left:auto;padding-right:8px}
+.nl-navlinks a{
+  font-family:var(--nl-mono) !important;
+  font-size:11px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;
+  padding:6px 10px;border:2px solid var(--nl-ink);
+  background:var(--nl-paper);color:var(--nl-ink) !important;
+}
+.nl-navlinks a:hover{background:var(--nl-yellow);color:var(--nl-ink) !important}
+.nl-navlinks a.nl-navcta{background:var(--nl-red);border-color:var(--nl-red);color:#fff !important}
+.nl-navlinks a.nl-navcta:hover{background:var(--nl-ink);border-color:var(--nl-ink)}
+.variant-menu-button{color:var(--nl-ink) !important}
+@media(max-width:900px){.nl-navlinks{display:none}}
+@media(min-width:901px){.variant-menu-button{display:none !important}}
 footer{
   background:var(--nl-paper2);
   border-top:3px solid var(--nl-ink) !important;
@@ -87,9 +104,37 @@ footer{
   border-top:3px solid var(--nl-ink) !important;
   border-bottom:3px solid var(--nl-ink) !important;
 }
-/* hero photography: colored and chunky, dimmed only enough for white type */
-.intro::before,.product-hero::before,header::before{
-  filter:contrast(1.05) brightness(.55) !important;
+/* hero photography: bright chunky color, scrim only where type sits */
+.intro::before{filter:contrast(1.05) brightness(.55) !important}
+.product-hero::before{filter:contrast(1.05) !important}
+body[data-hero="photo"] header::before{filter:contrast(1.05) brightness(.8) !important}
+
+/* compact mock-composition hero: fixed height band, bottom gradient only */
+.product-hero{
+  height:auto !important;
+  min-height:340px !important;
+  padding-top:44px !important;
+  margin-top:0 !important;
+  border-bottom:3px solid var(--nl-ink);
+}
+.product-hero::after{
+  background:linear-gradient(to top,rgba(20,19,18,.55),rgba(20,19,18,0) 55%) !important;
+}
+.product-hero .ph-title{font-size:clamp(2rem,5.5vw,4rem) !important;text-shadow:none !important}
+.product-hero .ph-inner{padding-bottom:22px !important}
+.product-hero .ph-eyebrow{margin-bottom:10px !important;text-shadow:none !important}
+.product-hero .ph-sub{margin-top:12px !important;line-height:1.6 !important;text-shadow:none !important}
+@media(max-width:720px){.product-hero{min-height:300px !important}}
+@media(max-width:400px){.product-hero{min-height:260px !important}}
+
+/* team photo header: same compact bright treatment */
+body[data-hero="photo"] header{
+  margin-top:0 !important;
+  padding:120px 0 64px !important;
+  border-bottom:3px solid var(--nl-ink);
+}
+body[data-hero="photo"] header::after{
+  background:linear-gradient(to top,rgba(20,19,18,.6),rgba(20,19,18,0) 60%) !important;
 }
 
 /* photo-hero pages (team): light type over the photo, no ink-on-dark */
@@ -102,6 +147,32 @@ body[data-hero="photo"] header .kicker{color:var(--nl-red) !important;text-shado
 body[data-hero="photo"] header h1 .laser{
   color:var(--nl-red) !important;
   -webkit-text-stroke:0 !important;
+}
+
+/* product blocks: flat color slabs, the approved mock's signature section */
+.nl-blocks{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:3px solid var(--nl-ink)}
+.nl-block{
+  padding:18px 16px 20px;min-height:150px;
+  display:flex;flex-direction:column;gap:8px;
+  border-right:3px solid var(--nl-ink);
+  text-decoration:none;color:inherit;
+}
+.nl-block:last-child{border-right:none}
+.nl-block-n{font-family:var(--nl-mono);font-size:11px;letter-spacing:.2em}
+.nl-block-name{
+  font-family:var(--nl-display);font-weight:900;font-style:italic;
+  font-size:21px;letter-spacing:-.5px;
+}
+.nl-block-tag{font-size:12.5px;line-height:1.45}
+.nl-b-red{background:var(--nl-red);color:#fff}
+.nl-b-blue{background:var(--nl-blue);color:#fff}
+.nl-b-ink{background:var(--nl-ink);color:var(--nl-paper)}
+.nl-b-yellow{background:var(--nl-yellow);color:var(--nl-ink)}
+.nl-block:hover .nl-block-name{text-decoration:underline}
+@media(max-width:720px){
+  .nl-blocks{grid-template-columns:repeat(2,1fr)}
+  .nl-block:nth-child(2){border-right:none}
+  .nl-block:nth-child(1),.nl-block:nth-child(2){border-bottom:3px solid var(--nl-ink)}
 }
 
 /* buttons: flat red slabs, italic display caps */
