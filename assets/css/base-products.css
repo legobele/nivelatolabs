@@ -43,4 +43,4 @@ header .lede{animation-delay:.26s}
 @media(prefers-reduced-motion:reduce){.variant-track{transition:none}.variant-panel{transition:none}}
 @media(max-width:480px){.variant-nav{min-height:60px;padding:6px 14px}.variant-mark{width:30px;height:30px}.variant-wordmark{font-size:.88rem}.variant-menu-button{right:12px}.variant-menu-close{top:14px;right:14px}.variant-menu-inner{padding-top:78px}}
 @media(prefers-reduced-motion:reduce){.variant-menu{transition:none}}
-@media(max-width:380px){.variant-nav .variant-wordmark{display:none}.variant-nav{border-radius:20px;min-height:56px}}
+@media(max-width:380px){.variant-nav .variant-wordmark{display:none}.variant-nav{border-radius:0;min-height:56px}}

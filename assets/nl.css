@@ -20,7 +20,7 @@ nav ul a,.variant-menu-inner>a,.variant-menu-row>a,.variant-sub-toggle,
 }
 
 /* flat surfaces, hard ink borders, no soft shadows or glass */
-nav,footer,.card,.btn,.btn.ghost,
+footer,.card,.btn,.btn.ghost,
 .cookie-sheet-inner,.cookie-cue,.cookie-alert,.cookie-thanks,
 .tab,.tabpanel,.step,.tier,.badge,.phone,.soon,.pr-card,.cookie-close,
 table,th,td{
@@ -29,15 +29,6 @@ table,th,td{
   backdrop-filter:none !important;
   -webkit-backdrop-filter:none !important;
 }
-nav{
-  position:sticky;top:0;margin:0 !important;
-  background:var(--nl-paper) !important;
-  background-image:none !important;
-  border:0 !important;
-  border-bottom:3px solid var(--nl-ink) !important;
-}
-.variant-nav::before{display:none !important}
-
 /* desktop inline nav chips (mock composition); hamburger only on small screens */
 .nl-navlinks{display:flex;align-items:center;gap:6px;margin-left:auto;padding-right:8px}
 .nl-navlinks a{

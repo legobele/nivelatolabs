@@ -20,4 +20,4 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
      the old top nav (the redesigned pages' footers carry link rows). */
   footer a{color:var(--muted);text-decoration:none;transition:color .2s}
 footer a:hover{color:var(--ink)}
-@media(max-width:380px){.variant-nav .variant-wordmark{display:none}.variant-nav{border-radius:20px;min-height:56px}}
+@media(max-width:380px){.variant-nav .variant-wordmark{display:none}.variant-nav{border-radius:0;min-height:56px}}
