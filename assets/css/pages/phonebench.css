@@ -1,0 +1,5 @@
+
+  .faq-item h3 .pass{color:var(--laser)}
+  .faq-item h3 .fail{color:#9a9aa3}
+  .faq-item h3 .live{color:var(--amber2)}
+  #phonebench-page .credit{margin-top:32px;color:var(--dim);font-family:'Courier New',Courier,monospace;font-size:.82rem}

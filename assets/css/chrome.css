@@ -1,0 +1,81 @@
+
+/* ---- MOTION SYSTEM (Oct 2026, "zero jump-cuts"; docs/motion-system.md) ----
+   One motion language across Nivelato Labs surfaces; tokens are shared
+   with the app (canonical doc: DESIGN_SYSTEM_LABS.md in the app repo).
+   Additive only: entrances stay keyframe-based and content is visible
+   with no JS (the reveal system still only hides under html.js).
+   Everything collapses under prefers-reduced-motion. */
+:root{
+  --niv-mo-ease:cubic-bezier(.22,1,.36,1);
+  --niv-mo-micro:160ms;
+  --niv-mo-view:300ms;
+  --niv-mo-enter:560ms;
+}
+@keyframes niv-mo-menu-in{from{opacity:0;transform:translateY(10px)}}
+.btn{transition:background-color var(--niv-mo-micro) var(--niv-mo-ease),color var(--niv-mo-micro) var(--niv-mo-ease),border-color var(--niv-mo-micro) var(--niv-mo-ease),transform var(--niv-mo-micro) var(--niv-mo-ease)}
+.btn:active{transform:scale(.98)}
+nav a,footer a{transition:color var(--niv-mo-micro) var(--niv-mo-ease),background-color var(--niv-mo-micro) var(--niv-mo-ease)}
+header .kicker,header h1,header .lede,header .cta-row,header .rule{animation-duration:var(--niv-mo-enter);animation-timing-function:var(--niv-mo-ease)}
+html.js .reveal{transition:opacity var(--niv-mo-enter) var(--niv-mo-ease),transform var(--niv-mo-enter) var(--niv-mo-ease)}
+.variant-menu{transition:opacity var(--niv-mo-view) var(--niv-mo-ease),visibility 0s linear var(--niv-mo-view)}
+body.variant-menu-open .variant-menu{transition:opacity var(--niv-mo-view) var(--niv-mo-ease)}
+body.variant-menu-open .variant-menu-inner{animation:niv-mo-menu-in var(--niv-mo-view) var(--niv-mo-ease)}
+.variant-menu-inner>a{transition:background-color var(--niv-mo-micro) var(--niv-mo-ease),color var(--niv-mo-micro) var(--niv-mo-ease)}
+.variant-lang-list:not([hidden]){animation:niv-mo-menu-in var(--niv-mo-view) var(--niv-mo-ease)}
+.variant-menu-row>a{transition:background-color var(--niv-mo-micro) var(--niv-mo-ease),color var(--niv-mo-micro) var(--niv-mo-ease)}
+.variant-sub-toggle{transition:background-color var(--niv-mo-micro) var(--niv-mo-ease)}
+.variant-submenu a{transition:background-color var(--niv-mo-micro) var(--niv-mo-ease),color var(--niv-mo-micro) var(--niv-mo-ease)}
+.variant-sub-chev{transition:transform var(--niv-mo-micro) var(--niv-mo-ease)}
+.variant-sub-toggle[aria-expanded="true"] .variant-sub-chev{transform:rotate(180deg)}
+.variant-lang-chev{display:inline-block;transition:transform var(--niv-mo-micro) var(--niv-mo-ease)}
+.variant-lang-current[aria-expanded="true"] .variant-lang-chev{transform:rotate(180deg)}
+.variant-lang-current{transition:border-color var(--niv-mo-micro) var(--niv-mo-ease)}
+.variant-lang-option{transition:background-color var(--niv-mo-micro) var(--niv-mo-ease),border-color var(--niv-mo-micro) var(--niv-mo-ease)}
+.lang-toggle{transition:background-color var(--niv-mo-micro) var(--niv-mo-ease),color var(--niv-mo-micro) var(--niv-mo-ease),border-color var(--niv-mo-micro) var(--niv-mo-ease)}
+.card{transition:border-color var(--niv-mo-micro) var(--niv-mo-ease),background-color var(--niv-mo-micro) var(--niv-mo-ease)}
+@media(prefers-reduced-motion:reduce){
+  .variant-menu{transition:none}
+  html.js .reveal{transition:none}
+  body.variant-menu-open .variant-menu-inner,.variant-lang-list:not([hidden]){animation:none}
+  .btn,.variant-menu-inner>a,.variant-menu-row>a,.variant-sub-toggle,.variant-submenu,.variant-submenu a,.variant-sub-chev,.variant-lang-current,.variant-lang-option,.lang-toggle,.card,nav a,footer a{transition:none}
+  .btn:active{transform:none}
+}
+
+/* ---- shared site fixes (consolidated from per-page inline blocks) ---- */
+
+/* Site fixes (Nov 2026): anchor offset under the sticky pill
+   header, unified footer link spacing. */
+h1,h2,h3,section[id]{scroll-margin-top:128px}
+footer .foot-links a{margin-right:18px}
+footer .foot-links a:last-child{margin-right:0}
+.cookie-sheet-inner{position:relative}
+.cookie-close{position:absolute;top:10px;right:10px;width:38px;height:38px;border:1px solid rgba(255,255,255,.28);border-radius:50%;background:transparent;color:#fff;font-size:1.25rem;line-height:1;cursor:pointer;z-index:2}
+.cookie-close:hover{background:rgba(255,255,255,.08)}
+header .scroll-cue{position:absolute;left:50%;bottom:14px;transform:translateX(-50%)}
+@media(max-width:860px){header{padding-bottom:88px}}
+.page-head{position:relative;padding-bottom:88px}
+.page-head .scroll-cue{position:absolute;left:50%;bottom:14px;transform:translateX(-50%)}
+
+/* ---- custom dual cursor (consolidated) ---- */
+
+  /* Custom dual cursor: slow outer ring + springy inner dot that can
+     overshoot (overflow) the ring on fast moves. Fine pointers only. */
+  #cur-outer, #cur-inner {
+    position: fixed; top: 0; left: 0; z-index: 9999;
+    pointer-events: none; border-radius: 50%;
+    opacity: 0; transition: opacity .25s;
+    will-change: transform;
+  }
+  #cur-outer {
+    width: 38px; height: 38px;
+    border: 1.5px solid rgba(255,255,255,.85);
+    transition: opacity .25s, width .2s, height .2s, border-color .2s;
+  }
+  #cur-outer.grow { width: 58px; height: 58px; border-color: rgba(255,255,255,.9); }
+  #cur-inner {
+    width: 8px; height: 8px;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(255,255,255,.7);
+  }
+  body.cur-on #cur-outer, body.cur-on #cur-inner { opacity: 1; }
+

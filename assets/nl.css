@@ -1,0 +1,260 @@
+/* Nivelato Labs brand layer: raw italic type, flat color, hard borders.
+   Loaded last on every page; wins ties over base-*.css and chrome.css. */
+
+@font-face{
+  font-family:'Archivo Black';
+  src:url('/assets/fonts/ArchivoBlack-Regular.ttf') format('truetype');
+  font-weight:400 900;
+  font-display:swap;
+}
+
+:root{
+  color-scheme:light;
+  --nl-paper:#EAE7DC;
+  --nl-paper2:#E0DDCF;
+  --nl-card:#F2F0E6;
+  --nl-ink:#141312;
+  --nl-muted:#4d493f;
+  --nl-dim:#6f6a5c;
+  --nl-red:#FF2D20;
+  --nl-blue:#2418FF;
+  --nl-yellow:#FFC700;
+  --nl-display:'Arial Black','Archivo Black',Arial,sans-serif;
+  --nl-body:Arial,Helvetica,sans-serif;
+  --nl-mono:'Courier New',Courier,monospace;
+  /* re-theme the legacy variables every base file builds on */
+  --bg:var(--nl-paper);
+  --bg2:var(--nl-paper2);
+  --card:var(--nl-card);
+  --line:var(--nl-ink);
+  --ink:var(--nl-ink);
+  --muted:var(--nl-muted);
+  --dim:var(--nl-dim);
+  --amber:var(--nl-red);
+  --amber2:#d81f13;
+  --laser:var(--nl-red);
+  --radius:0px;
+}
+
+body{
+  background:var(--nl-paper);
+  color:var(--nl-ink);
+  font-family:var(--nl-body);
+}
+
+/* display type: heavy italic everywhere a heading speaks */
+h1,h2,h3,
+.brand,.variant-wordmark,.ph-title,.card h3,.intro,.intro span,
+.tname,.pname,.step h3,.tabpanel h3,.doc-card h3,.cform-done h3,.stat b,.total b,.page-head h1,.tab{
+  font-family:var(--nl-display) !important;
+  font-weight:900 !important;
+  font-style:italic !important;
+  letter-spacing:-.01em;
+}
+h1,.ph-title{text-transform:uppercase}
+
+/* micro labels, kickers, nav links: typewriter mono */
+.kicker,.sec-kicker,.rule,.card .n,
+nav ul a,.variant-menu-inner>a,.variant-menu-row>a,.variant-sub-toggle,
+.photo-credit{
+  font-family:var(--nl-mono) !important;
+}
+
+/* flat surfaces, hard ink borders, no soft shadows or glass */
+nav,footer,.card,.btn,.btn.ghost,
+.cookie-sheet-inner,.cookie-cue,.cookie-alert,.cookie-thanks,
+.tab,.tabpanel,.step,.tier,.badge,.phone,.soon,.pr-card,.cookie-close,
+input,textarea,select,table,th,td{
+  border-radius:0 !important;
+  box-shadow:none !important;
+  backdrop-filter:none !important;
+  -webkit-backdrop-filter:none !important;
+}
+nav{
+  background:var(--nl-paper) !important;
+  background-image:none !important;
+  border-bottom:3px solid var(--nl-ink) !important;
+}
+.variant-nav::before{display:none !important}
+footer{
+  background:var(--nl-paper2);
+  border-top:3px solid var(--nl-ink) !important;
+}
+.card,input,textarea,select{
+  border:2px solid var(--nl-ink) !important;
+}
+.alt{
+  border-top:3px solid var(--nl-ink) !important;
+  border-bottom:3px solid var(--nl-ink) !important;
+}
+/* hero photography: colored and chunky, dimmed only enough for white type */
+.intro::before,.product-hero::before,header::before{
+  filter:contrast(1.05) brightness(.55) !important;
+}
+
+/* photo-hero pages (team): light type over the photo, no ink-on-dark */
+body[data-hero="photo"] header h1,
+body[data-hero="photo"] header .lede{
+  color:var(--nl-paper) !important;
+  text-shadow:none !important;
+}
+body[data-hero="photo"] header .kicker{color:var(--nl-red) !important;text-shadow:none !important}
+body[data-hero="photo"] header h1 .laser{
+  color:var(--nl-red) !important;
+  -webkit-text-stroke:0 !important;
+}
+
+/* buttons: flat red slabs, italic display caps */
+.btn{
+  background:var(--nl-red) !important;
+  color:#fff !important;
+  border:2px solid var(--nl-ink) !important;
+  font-family:var(--nl-display) !important;
+  font-style:italic !important;
+  text-transform:uppercase;
+  letter-spacing:.01em;
+}
+.btn:hover{background:var(--nl-ink) !important;color:var(--nl-paper) !important}
+.btn.ghost{
+  background:transparent !important;
+  color:var(--nl-ink) !important;
+  border:2px solid var(--nl-ink) !important;
+}
+.btn.ghost:hover{background:var(--nl-yellow) !important;color:var(--nl-ink) !important}
+
+/* nav lockup */
+.variant-wordmark{
+  font-family:var(--nl-display) !important;
+  font-style:italic !important;
+  text-transform:uppercase;
+  color:var(--nl-ink) !important;
+}
+.variant-mark{color:var(--nl-red) !important}
+nav ul a{color:var(--nl-muted) !important;text-transform:uppercase;letter-spacing:.08em}
+nav ul a:hover,nav ul a[aria-current]{color:var(--nl-red) !important}
+
+/* full-screen menu overlay: flat paper sheet, hard ink rows */
+.variant-menu{color:var(--nl-ink)}
+.variant-sheet{
+  background:var(--nl-paper) !important;
+  border:3px solid var(--nl-ink) !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+.variant-menu-inner>a,.variant-menu-row>a,.variant-row,.variant-sub-toggle,.variant-submenu a,.variant-back{
+  color:var(--nl-ink) !important;
+  font-family:var(--nl-display) !important;
+  font-style:italic !important;
+  text-transform:uppercase;
+  border-radius:0 !important;
+}
+.variant-menu-inner>a,.variant-row{
+  border-bottom:2px solid var(--nl-ink) !important;
+}
+.variant-menu-item{border-bottom:none !important}
+.variant-sub-toggle{border-left:2px solid var(--nl-ink) !important}
+.variant-menu-inner>a:hover,.variant-menu-inner>a:focus-visible,
+.variant-row:hover,.variant-row:focus-visible,
+.variant-menu-row>a:hover,.variant-sub-toggle:hover,.variant-submenu a:hover{
+  background:var(--nl-yellow) !important;
+  color:var(--nl-ink) !important;
+}
+.variant-drill-chev,.variant-back-chev,.variant-sub-chev{color:var(--nl-red) !important}
+.variant-menu-close{
+  background:var(--nl-paper) !important;
+  border:2px solid var(--nl-ink) !important;
+  border-radius:0 !important;
+  color:var(--nl-ink) !important;
+}
+.variant-menu-close:hover{background:var(--nl-red) !important;color:#fff !important}
+
+/* brand tick (the square glyph) on light ground */
+.brand .tick{border-color:var(--nl-red) !important;border-radius:0 !important}
+.brand .tick::after{border-color:var(--nl-red) !important}
+
+/* kickers and rules */
+.kicker,.sec-kicker{color:var(--nl-red) !important;letter-spacing:.28em;text-transform:uppercase}
+.rule{border-top:2px solid var(--nl-ink) !important;color:var(--nl-dim)}
+.rule b{color:var(--nl-red) !important}
+.card a.more{color:var(--nl-red) !important}
+a:hover{color:var(--nl-red)}
+
+/* intro splash: flat ink screen, red mark, paper wordmark */
+.intro{background:var(--nl-ink) !important;color:var(--nl-paper) !important}
+.intro::after{display:none !important}
+.intro .intro-mark{color:var(--nl-red) !important;filter:none !important}
+.intro span{color:var(--nl-paper) !important}
+
+/* scroll cue */
+.scroll-cue{
+  font-family:var(--nl-mono) !important;
+  color:var(--nl-ink) !important;
+  background:var(--nl-paper) !important;
+  border:2px solid var(--nl-ink) !important;
+  border-radius:0 !important;
+}
+
+/* cookie notice: same flat treatment */
+.cookie-cue,.cookie-alert{
+  background:var(--nl-ink) !important;
+  color:var(--nl-paper) !important;
+  font-family:var(--nl-mono) !important;
+  border:2px solid var(--nl-ink) !important;
+}
+.cookie-sheet-inner{
+  background:var(--nl-paper) !important;
+  color:var(--nl-ink) !important;
+  border:3px solid var(--nl-ink) !important;
+}
+/* consent bar: flat paper slab with ink border, red primary action */
+.consent-bar{
+  background:var(--nl-paper) !important;
+  border:2px solid var(--nl-ink) !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  backdrop-filter:none !important;
+  -webkit-backdrop-filter:none !important;
+  color:var(--nl-ink) !important;
+}
+.consent-bar .cb-title{
+  font-family:var(--nl-display) !important;
+  font-style:italic !important;
+  text-transform:uppercase;
+  color:var(--nl-ink) !important;
+}
+.consent-bar .cb{
+  border-radius:0 !important;
+  border:2px solid var(--nl-ink) !important;
+  background:transparent !important;
+  color:var(--nl-ink) !important;
+  font-family:var(--nl-display) !important;
+  font-style:italic !important;
+  text-transform:uppercase;
+}
+.consent-bar .cb.primary{background:var(--nl-red) !important;color:#fff !important}
+.consent-bar a{color:var(--nl-red) !important}
+.cookie-close{
+  border:2px solid var(--nl-ink) !important;
+  color:var(--nl-ink) !important;
+  background:var(--nl-paper) !important;
+}
+.cookie-close:hover{background:var(--nl-red) !important;color:#fff !important}
+
+/* cookie modal family */
+.cookie-sheet-title{font-family:var(--nl-display) !important;font-style:italic !important;text-transform:uppercase}
+.cookie-thanks{background:var(--nl-paper) !important;color:var(--nl-ink) !important;border:2px solid var(--nl-ink) !important}
+
+/* forms */
+input,textarea,select{
+  background:var(--nl-card) !important;
+  color:var(--nl-ink) !important;
+  font-family:var(--nl-body) !important;
+}
+input:focus,textarea:focus,select:focus{outline:3px solid var(--nl-red) !important;outline-offset:0}
+::placeholder{color:var(--nl-dim) !important}
+
+/* photos ship pre-pixelated; keep browsers from smoothing them further */
+img{image-rendering:pixelated}
+
+/* selection */
+::selection{background:var(--nl-red);color:#fff}

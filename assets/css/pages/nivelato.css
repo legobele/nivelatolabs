@@ -1,0 +1,14 @@
+
+  /* Combined Nivelato page: overview block styles lifted from the
+     products page (.f-meta/.f-lede/.ticks), the get-section grid under
+     its anchor id, and scroll margin so anchored sections park below
+     the sticky header (same mechanism as the About pages). */
+  .f-meta{font-family:'Courier New',Courier,monospace;font-size:.8rem;color:var(--dim);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+  .f-lede{color:var(--muted);font-size:1.08rem;max-width:64ch;margin-bottom:20px}
+  .f-lede strong{color:var(--ink)}
+  .ticks{list-style:none;display:grid;gap:10px;margin:22px 0 28px}
+  .ticks li{color:var(--muted);padding-left:24px;position:relative;max-width:62ch}
+  .ticks li::before{content:"\2713";position:absolute;left:0;color:#fff;font-weight:700}
+  #get .app-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  @media(max-width:880px){#get .app-grid{grid-template-columns:1fr}}
+  #overview,#features,#how,#pricing,#get{scroll-margin-top:100px}
