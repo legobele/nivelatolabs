@@ -54,14 +54,14 @@ nav{
 @media(min-width:901px){.variant-menu-button{display:none !important}}
 footer{
   background:var(--nl-paper2);
-  border-top:3px solid var(--nl-ink) !important;
+  border-top:3px solid var(--nl-ink);
 }
 .card{
-  border:2px solid var(--nl-ink) !important;
+  border:2px solid var(--nl-ink);
 }
 .alt{
-  border-top:3px solid var(--nl-ink) !important;
-  border-bottom:3px solid var(--nl-ink) !important;
+  border-top:3px solid var(--nl-ink);
+  border-bottom:3px solid var(--nl-ink);
 }
 /* hero photography: bright chunky color, scrim only where type sits */
 .intro::before{filter:contrast(1.05) brightness(.55) !important}
@@ -182,13 +182,13 @@ nav ul a:hover,nav ul a[aria-current]{color:var(--nl-red) !important}
 
 /* brand tick (the square glyph) on light ground */
 .brand .tick{border-color:var(--nl-red) !important;border-radius:0 !important}
-.brand .tick::after{border-color:var(--nl-red) !important}
+.brand .tick::after{border-color:var(--nl-red)}
 
 /* kickers and rules */
 .kicker,.sec-kicker{color:var(--nl-red) !important;letter-spacing:.28em;text-transform:uppercase}
-.rule{border-top:2px solid var(--nl-ink) !important;color:var(--nl-dim)}
-.rule b{color:var(--nl-red) !important}
-.card a.more{color:var(--nl-red) !important}
+.rule{border-top:2px solid var(--nl-ink);color:var(--nl-dim)}
+.rule b{color:var(--nl-red)}
+.card a.more{color:var(--nl-red)}
 a:hover{color:var(--nl-red)}
 
 /* intro splash: flat ink screen, red mark, paper wordmark */
