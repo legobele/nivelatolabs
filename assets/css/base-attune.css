@@ -106,8 +106,8 @@ body.cookie-thanks-on .cookie-thanks.at-bottom{top:12px;bottom:auto}
 .consent-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:380;max-width:760px;margin:0 auto;border:1px solid rgba(255,255,255,.18);border-radius:18px;background:rgba(13,13,16,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.5);font-size:.9rem;color:var(--muted);line-height:1.5}
 .consent-bar[hidden]{display:none}
 .consent-bar p{margin:0 0 12px}
-.consent-bar a{color:var(--ink)}
-.consent-bar .cb-title{color:var(--ink);font-weight:600;margin-bottom:4px;display:block}
+.consent-bar a{}
+.consent-bar .cb-title{font-weight:600;margin-bottom:4px;display:block}
 .consent-bar .cb-actions{display:flex;gap:8px;flex-wrap:wrap}
 .consent-bar button.cb{font:inherit;font-size:.88rem;font-weight:600;border-radius:999px;padding:9px 16px;cursor:pointer;border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.05);color:var(--ink)}
 .consent-bar button.cb.primary{background:#fff;color:#141414;border-color:#fff}

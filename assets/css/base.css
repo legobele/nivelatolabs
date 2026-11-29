@@ -42,7 +42,7 @@ header .rule{animation-delay:.54s}
 .intro::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 90% 80% at 50% 45%,rgba(5,5,5,.16),rgba(5,5,5,.62))}
 .intro .intro-mark,.intro span{position:relative;z-index:1}
 .intro-mark{width:clamp(128px,32vw,216px);height:auto;color:#fff;filter:drop-shadow(0 2px 22px rgba(0,0,0,.5));animation:rise .8s ease both}
-.intro span{font-family:'Arial Black','Archivo Black',Arial,sans-serif;font-weight:700;letter-spacing:.42em;font-size:clamp(.95rem,3.4vw,1.6rem);color:#fafafa;text-transform:uppercase;animation:rise .8s ease .1s both}
+.intro span{font-family:'Arial Black','Archivo Black',Arial,sans-serif;font-weight:700;letter-spacing:.42em;font-size:clamp(.95rem,3.4vw,1.6rem);text-transform:uppercase;animation:rise .8s ease .1s both}
 html.intro-seen .intro{display:none}
 @keyframes introout{to{opacity:0;visibility:hidden}}
 /* Scroll cue: a small glass HUD pill fixed at the bottom of the first
@@ -74,7 +74,7 @@ html.js .reveal.in{opacity:1;transform:none}
 .variant-menu-button{position:absolute;top:50%;transform:translateY(-50%);right:20px;z-index:2;width:44px;height:44px;padding:0 10px;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
 .variant-menu-button i{display:block;width:22px;height:2.5px;border-radius:2px;background:currentColor}
 .variant-menu{position:fixed;inset:0;z-index:400;background:rgba(3,3,4,0);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility 0s linear .3s,background .45s ease}
-.variant-sheet{position:absolute;top:12px;right:12px;width:min(440px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow-y:auto;background:rgba(9,9,11,.97);border:1px solid rgba(255,255,255,.16);border-radius:30px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.variant-sheet{position:absolute;top:12px;right:12px;width:min(440px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow-y:auto}
 body.variant-menu-closing .variant-menu{opacity:1;visibility:visible;pointer-events:none;background:rgba(3,3,4,0)}
 body.variant-menu-open .variant-menu{opacity:1;visibility:visible;pointer-events:auto;background:rgba(3,3,4,.5);transition:opacity .3s ease,background .45s ease}
 .variant-menu-inner{width:100%;margin:0;padding:78px 0 30px;display:flex;flex-direction:column;gap:2px}
@@ -88,7 +88,7 @@ body.variant-menu-open .variant-menu{opacity:1;visibility:visible;pointer-events
 .variant-menu-row{display:flex;align-items:stretch}
 .variant-menu-row>a{flex:1;min-width:0;min-height:54px;display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-size:1.08rem;font-weight:600;text-align:center}
 .variant-menu-row>a:hover,.variant-menu-row>a:focus-visible{color:#fff;background:rgba(255,255,255,.06)}
-.variant-sub-toggle{flex:none;width:58px;min-height:54px;display:flex;align-items:center;justify-content:center;background:transparent;border:0;border-left:1px solid rgba(255,255,255,.08);color:#fff;cursor:pointer;font-size:.8rem;padding:0}
+.variant-sub-toggle{flex:none;width:58px;min-height:54px;display:flex;align-items:center;justify-content:center;background:transparent;border:0;color:#fff;cursor:pointer;font-size:.8rem;padding:0}
 .variant-sub-toggle:hover,.variant-sub-toggle:focus-visible{background:rgba(255,255,255,.06)}
 .variant-sub-chev{display:inline-block}
 .variant-submenu{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows var(--niv-mo-view,300ms) var(--niv-mo-ease,ease),opacity var(--niv-mo-view,300ms) var(--niv-mo-ease,ease),visibility 0s linear var(--niv-mo-view,300ms)}
@@ -98,7 +98,7 @@ body.variant-menu-open .variant-menu{opacity:1;visibility:visible;pointer-events
 .variant-submenu a:hover,.variant-submenu a:focus-visible{color:#fff;background:rgba(255,255,255,.07)}
 .variant-menu-actions{margin-top:24px;display:grid;gap:10px}
 .variant-menu-actions .btn{text-align:center;justify-content:center}
-.variant-menu-close{position:absolute;top:14px;right:14px;z-index:10;width:44px;height:44px;border:1px solid rgba(255,255,255,.28);border-radius:50%;background:transparent;color:#fff;font-size:1.35rem;line-height:1;cursor:pointer}
+.variant-menu-close{position:absolute;top:14px;right:14px;z-index:10;width:44px;height:44px;font-size:1.35rem;line-height:1;cursor:pointer}
 /* Menu drill-in panels (Oct 2026): parent rows slide to a submenu
    panel instead of expanding in place. Labels stay centered across
    the full row width, the chevron rides the right edge without

@@ -49,7 +49,7 @@ h1,h2,h3,section[id]{scroll-margin-top:128px}
 footer .foot-links a{margin-right:18px}
 footer .foot-links a:last-child{margin-right:0}
 .cookie-sheet-inner{position:relative}
-.cookie-close{position:absolute;top:10px;right:10px;width:38px;height:38px;border:1px solid rgba(255,255,255,.28);border-radius:50%;background:transparent;color:#fff;font-size:1.25rem;line-height:1;cursor:pointer;z-index:2}
+.cookie-close{position:absolute;top:10px;right:10px;width:38px;height:38px;font-size:1.25rem;line-height:1;cursor:pointer;z-index:2}
 .cookie-close:hover{background:rgba(255,255,255,.08)}
 header .scroll-cue{position:absolute;left:50%;bottom:14px;transform:translateX(-50%)}
 @media(max-width:860px){header{padding-bottom:88px}}
