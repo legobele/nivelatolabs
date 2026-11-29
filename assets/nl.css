@@ -23,7 +23,7 @@ nav ul a,.variant-menu-inner>a,.variant-menu-row>a,.variant-sub-toggle,
 nav,footer,.card,.btn,.btn.ghost,
 .cookie-sheet-inner,.cookie-cue,.cookie-alert,.cookie-thanks,
 .tab,.tabpanel,.step,.tier,.badge,.phone,.soon,.pr-card,.cookie-close,
-input,textarea,select,table,th,td{
+table,th,td{
   border-radius:0 !important;
   box-shadow:none !important;
   backdrop-filter:none !important;
@@ -56,7 +56,7 @@ footer{
   background:var(--nl-paper2);
   border-top:3px solid var(--nl-ink) !important;
 }
-.card,input,textarea,select{
+.card{
   border:2px solid var(--nl-ink) !important;
 }
 .alt{

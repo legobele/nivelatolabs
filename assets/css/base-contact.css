@@ -12,7 +12,7 @@ h2{font-family:'Arial Black','Archivo Black',Arial,sans-serif;font-size:clamp(1.
 @media(max-width:620px){.cform-row{grid-template-columns:1fr}}
 .cform-field{margin-bottom:18px}
 .cform-field label{display:block;font-family:'Courier New',Courier,monospace,monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.cform-field input,.cform-field select,.cform-field textarea{width:100%;box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);border-radius:10px;color:var(--ink);font:inherit;font-size:.98rem;padding:12px 14px}
+.cform-field input,.cform-field select,.cform-field textarea{width:100%;box-sizing:border-box;background:var(--bg2);border:2px solid var(--nl-ink);border-radius:0;box-shadow:none;color:var(--ink);font:inherit;font-size:.98rem;padding:12px 14px}
 .cform-field textarea{resize:vertical;min-height:120px}
 .cform-field input:focus,.cform-field select:focus,.cform-field textarea:focus{outline:none;border-color:var(--dim)}
 .cform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
