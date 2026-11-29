@@ -329,3 +329,6 @@ img{image-rendering:pixelated}
 
 /* selection */
 ::selection{background:var(--nl-red);color:#fff}
+
+/* interior page heads: clear the sticky nav */
+.page-head{padding-top:64px !important;margin-top:0 !important}
