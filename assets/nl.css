@@ -65,24 +65,24 @@ footer{
 }
 /* hero photography: bright chunky color, scrim only where type sits */
 .intro::before{filter:contrast(1.05) brightness(.55) !important}
-.product-hero::before{filter:contrast(1.05) !important}
+.product-hero::before{filter:contrast(1.05)}
 body[data-hero="photo"] header::before{filter:contrast(1.05) brightness(.8) !important}
 
 /* compact mock-composition hero: fixed height band, bottom gradient only */
 .product-hero{
-  height:auto !important;
-  min-height:340px !important;
-  padding-top:44px !important;
-  margin-top:0 !important;
+  height:auto;
+  min-height:340px;
+  padding-top:44px;
+  margin-top:0;
   border-bottom:3px solid var(--nl-ink);
 }
 .product-hero::after{
-  background:linear-gradient(to top,rgba(20,19,18,.55),rgba(20,19,18,0) 55%) !important;
+  background:linear-gradient(to top,rgba(20,19,18,.55),rgba(20,19,18,0) 55%);
 }
-.product-hero .ph-title{font-size:clamp(2rem,5.5vw,4rem) !important;text-shadow:none !important}
-.product-hero .ph-inner{padding-bottom:22px !important}
-.product-hero .ph-eyebrow{margin-bottom:10px !important;text-shadow:none !important}
-.product-hero .ph-sub{margin-top:12px !important;line-height:1.6 !important;text-shadow:none !important}
+.product-hero .ph-title{font-size:clamp(2rem,5.5vw,4rem);text-shadow:none}
+.product-hero .ph-inner{padding-bottom:22px}
+.product-hero .ph-eyebrow{margin-bottom:10px;text-shadow:none}
+.product-hero .ph-sub{margin-top:12px;line-height:1.6;text-shadow:none}
 @media(max-width:720px){.product-hero{min-height:300px !important}.product-hero .ph-title{font-size:clamp(1.9rem,8.6vw,3rem) !important}}
 @media(max-width:400px){.product-hero{min-height:260px !important}}
 
