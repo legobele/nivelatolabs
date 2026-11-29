@@ -124,7 +124,7 @@ body[data-hero="photo"] header::before{filter:contrast(1.05) brightness(.8) !imp
 .product-hero .ph-inner{padding-bottom:22px !important}
 .product-hero .ph-eyebrow{margin-bottom:10px !important;text-shadow:none !important}
 .product-hero .ph-sub{margin-top:12px !important;line-height:1.6 !important;text-shadow:none !important}
-@media(max-width:720px){.product-hero{min-height:300px !important}}
+@media(max-width:720px){.product-hero{min-height:300px !important}.product-hero .ph-title{font-size:clamp(2.2rem,10.5vw,3.2rem) !important}}
 @media(max-width:400px){.product-hero{min-height:260px !important}}
 
 /* team photo header: same compact bright treatment */
