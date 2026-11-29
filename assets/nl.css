@@ -260,7 +260,7 @@ a:hover{color:var(--nl-red)
 .cookie-sheet-inner{
   background:var(--nl-paper);
   color:var(--nl-ink);
-  border:3px solid var(--nl-ink);
+  padding:20px;
 }
 /* consent bar: flat paper slab with ink border, red primary action */
 .consent-bar{

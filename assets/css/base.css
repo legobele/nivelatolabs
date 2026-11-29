@@ -266,14 +266,14 @@ body.company-pop-open{overflow:hidden}
 .cookie-row-text{display:flex;flex-direction:column}
 .cookie-row-name{color:var(--ink);font-size:.94rem}
 .cookie-row-desc{color:var(--muted);font-size:.8rem}
-.cookie-switch{position:relative;width:56px;height:32px;flex:none;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:#34343a;cursor:pointer;padding:0}
-.cookie-switch .cookie-knob{position:absolute;top:2px;left:2px;width:26px;height:26px;border-radius:50%;background:#fff;transition:left .22s ease,background .22s ease}
-.cookie-switch.on{background:#fff;border-color:#fff}
-.cookie-switch.on .cookie-knob{left:26px;background:#000}
+.cookie-switch{position:relative;width:56px;height:32px;flex:none;border-radius:0;border:2px solid var(--nl-ink);background:var(--nl-paper);cursor:pointer;padding:0}
+.cookie-switch .cookie-knob{position:absolute;top:2px;left:2px;width:26px;height:26px;border-radius:0;background:var(--nl-ink);transition:left .22s ease,background .22s ease}
+.cookie-switch.on{background:var(--nl-red);border-color:var(--nl-ink)}
+.cookie-switch.on .cookie-knob{left:26px;background:var(--nl-ink)}
 .cookie-switch.locked{cursor:default;opacity:.85}
 .cookie-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-.cookie-btn{font:inherit;font-size:.86rem;color:var(--ink);background:transparent;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 16px;cursor:pointer}
-.cookie-btn-primary{background:#fafafa;color:#0a0a0b;border-color:#fafafa;font-weight:600;padding:11px 20px;grid-column:1/-1}
+.cookie-btn{font-family:var(--nl-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--nl-ink);background:var(--nl-paper);border:2px solid var(--nl-ink);border-radius:0;padding:9px 16px;cursor:pointer}
+.cookie-btn-primary{background:var(--nl-red);color:#fff;border-color:var(--nl-ink);font-weight:600;padding:11px 20px;grid-column:1/-1}
 body.cookie-locked{overflow:hidden}
 .cookie-thanks{position:fixed;height:52px;max-height:52px;overflow:hidden;top:136px;left:50%;transform:translateX(-50%);z-index:395;display:flex;align-items:center;gap:12px;padding:13px 26px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(14,14,17,.88);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);color:var(--ink);font-size:.95rem;box-shadow:0 18px 44px rgba(0,0,0,.5)}
 .cookie-thanks[hidden]{display:none}

@@ -40,7 +40,7 @@ section{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 
 @media(prefers-reduced-motion:reduce){.co-card,.co-slide,.co-full{transition:none}}
 @media(max-width:640px){.cookie-bar{flex-direction:column;align-items:flex-start}}
 .cookie-cue{position:fixed;top:136px;left:50%;transform:translateX(-50%);z-index:380;display:flex;flex-direction:column;align-items:center;gap:1px;padding:9px 26px 11px;border-radius:18px;border:1px solid rgba(255,255,255,.2);background:rgba(14,14,17,.8);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);color:var(--ink);cursor:pointer;font:inherit}
-.cookie-sheet{position:fixed;top:136px;left:50%;transform:translateX(-50%);z-index:390;width:min(430px,calc(100vw - 32px));border:1px solid rgba(255,255,255,.18);border-radius:22px;background:rgba(13,13,16,.92);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);padding:20px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.cookie-sheet{position:fixed;top:136px;left:50%;transform:translateX(-50%);z-index:390;width:min(430px,calc(100vw - 32px));border:3px solid var(--nl-ink);border-radius:0;background:var(--nl-paper);padding:0;box-shadow:none}
 .cookie-sheet{overflow:hidden;transition:width .34s cubic-bezier(.22,1,.36,1),height .34s cubic-bezier(.22,1,.36,1),border-radius .34s cubic-bezier(.22,1,.36,1)}
 @media(max-width:480px){.cookie-cue{top:126px}.cookie-sheet{top:126px}}
 @media(prefers-reduced-motion:reduce){.cookie-sheet,.cookie-sheet-inner{transition:none}.cookie-sheet-inner{opacity:1}}
@@ -73,7 +73,6 @@ body.cookie-locked.cookie-from-bottom .cookie-sheet{top:auto;bottom:14px}
 @media(max-width:380px){.variant-nav .variant-wordmark{display:none}.variant-nav{border-radius:0;min-height:56px}}
 @media(min-width:900px){body.cookie-present .cookie-thanks{top:auto;bottom:18px;transform-origin:50% 100%}}
 @media(max-width:899px){
-body.cookie-unscrolled .cookie-cue{top:88px;bottom:auto}
 body.cookie-locked.cookie-from-bottom .cookie-sheet{top:14px;bottom:auto}
 body.cookie-locked.cookie-from-bottom .variant-nav{position:fixed;top:auto;bottom:12px;left:12px;right:12px;min-height:66px;padding:6px 16px;margin:0;justify-content:center;background:var(--nl-paper);z-index:360}
 .cookie-thanks{left:12px;right:12px;width:auto;transform:none;height:64px;max-height:64px;justify-content:center;transform-origin:50% 0}
