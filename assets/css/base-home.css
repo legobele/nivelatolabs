@@ -62,7 +62,7 @@ body.cookie-thanks-on .cookie-thanks{top:14px}
 }
 @media(max-width:899px){.cookie-alert{top:14px}}
 @media(prefers-reduced-motion:reduce){.cookie-ring.flash{animation:none}}
-@media(min-width:900px){body.cookie-present .cookie-cue{top:84px}body.cookie-present .cookie-thanks{top:84px}}
+@media(min-width:900px){body.cookie-present:not(.cookie-unscrolled) .cookie-cue{top:84px}body.cookie-present .cookie-thanks{top:84px}}
 @media(max-width:899px){body.cookie-present .scroll-cue{opacity:0;visibility:hidden}}
 .cookie-cue{transition:opacity .18s ease}
 @media(max-width:899px){body.cookie-unscrolled .cookie-cue{left:12px;right:12px;transform:none;width:auto;padding:16px 20px 18px;border-radius:20px}}
