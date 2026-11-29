@@ -2,7 +2,7 @@ body{overflow-x:clip;background:var(--bg);color:var(--ink);font-family:Arial,Hel
 .brand{font-family:'Arial Black','Archivo Black',Arial,sans-serif;font-weight:700;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:10px}
 .brand .tick{width:26px;height:26px;border:2px solid var(--amber);border-radius:6px;position:relative;flex:none}
 nav ul{display:flex;gap:22px;list-style:none;font-size:.92rem}
-nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a{text-decoration:none}
 header{padding:110px 0 84px;position:relative;overflow:hidden}
 header::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 70% 0%,rgba(255,255,255,.09),transparent 65%);pointer-events:none}
 h1{font-family:'Arial Black','Archivo Black',Arial,sans-serif;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;font-weight:700;letter-spacing:-.02em;max-width:18ch}
