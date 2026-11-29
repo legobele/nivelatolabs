@@ -1,0 +1,42 @@
+/* Nivelato Labs design tokens: the single :root for the whole site */
+@font-face{
+  font-family:'Archivo Black';
+  src:url('/assets/fonts/ArchivoBlack-Regular.ttf') format('truetype');
+  font-weight:400 900;
+  font-display:swap;
+}
+
+:root{
+  color-scheme:light;
+  --nl-paper:#EAE7DC;
+  --nl-paper2:#E0DDCF;
+  --nl-card:#F2F0E6;
+  --nl-ink:#141312;
+  --nl-muted:#4d493f;
+  --nl-dim:#6f6a5c;
+  --nl-red:#FF2D20;
+  --nl-blue:#2418FF;
+  --nl-yellow:#FFC700;
+  --nl-display:'Arial Black','Archivo Black',Arial,sans-serif;
+  --nl-body:Arial,Helvetica,sans-serif;
+  --nl-mono:'Courier New',Courier,monospace;
+  /* legacy variable names, still referenced by the page CSS */
+  --bg:var(--nl-paper);
+  --bg2:var(--nl-paper2);
+  --card:var(--nl-card);
+  --line:var(--nl-ink);
+  --ink:var(--nl-ink);
+  --muted:var(--nl-muted);
+  --dim:var(--nl-dim);
+  --amber:var(--nl-red);
+  --amber2:#d81f13;
+  --laser:var(--nl-red);
+  --radius:0px;
+}
+
+body{
+  background:var(--nl-paper);
+  color:var(--nl-ink);
+  font-family:var(--nl-body);
+}
+

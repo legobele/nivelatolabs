@@ -1,47 +1,6 @@
 /* Nivelato Labs brand layer: raw italic type, flat color, hard borders.
    Loaded last on every page; wins ties over base-*.css and chrome.css. */
 
-@font-face{
-  font-family:'Archivo Black';
-  src:url('/assets/fonts/ArchivoBlack-Regular.ttf') format('truetype');
-  font-weight:400 900;
-  font-display:swap;
-}
-
-:root{
-  color-scheme:light;
-  --nl-paper:#EAE7DC;
-  --nl-paper2:#E0DDCF;
-  --nl-card:#F2F0E6;
-  --nl-ink:#141312;
-  --nl-muted:#4d493f;
-  --nl-dim:#6f6a5c;
-  --nl-red:#FF2D20;
-  --nl-blue:#2418FF;
-  --nl-yellow:#FFC700;
-  --nl-display:'Arial Black','Archivo Black',Arial,sans-serif;
-  --nl-body:Arial,Helvetica,sans-serif;
-  --nl-mono:'Courier New',Courier,monospace;
-  /* re-theme the legacy variables every base file builds on */
-  --bg:var(--nl-paper);
-  --bg2:var(--nl-paper2);
-  --card:var(--nl-card);
-  --line:var(--nl-ink);
-  --ink:var(--nl-ink);
-  --muted:var(--nl-muted);
-  --dim:var(--nl-dim);
-  --amber:var(--nl-red);
-  --amber2:#d81f13;
-  --laser:var(--nl-red);
-  --radius:0px;
-}
-
-body{
-  background:var(--nl-paper);
-  color:var(--nl-ink);
-  font-family:var(--nl-body);
-}
-
 /* display type: heavy italic everywhere a heading speaks */
 h1,h2,h3,
 .brand,.variant-wordmark,.ph-title,.card h3,.intro,.intro span,
@@ -332,3 +291,6 @@ img{image-rendering:pixelated}
 
 /* interior page heads: clear the sticky nav */
 .page-head{padding-top:64px !important;margin-top:0 !important}
+
+/* wordmark: flat, no glow */
+.variant-wordmark{text-shadow:none !important}

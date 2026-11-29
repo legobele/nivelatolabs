@@ -189,7 +189,6 @@ footer .mono{font-family:'Courier New',Courier,monospace;font-size:.76rem}
   .variant-menu-actions .btn{border-radius:4px}
 .variant-menu-actions .btn:hover{transform:none;box-shadow:none;background:#e6e6e9}
 .variant-menu-actions .btn.ghost:hover{background:rgba(255,255,255,.08);border-color:var(--line)}
-
 /* shared by two or more families */
 .variant-row,.variant-menu-inner>a,.variant-submenu a,.variant-sub-toggle{border-radius:14px}
 /* ---- Product hero (Oct 2026): the Nivelato hero from the app login
