@@ -51,9 +51,9 @@ html.intro-seen .intro{display:none}
    once the reader scrolls past 40px. Whisper-level: white at low opacity,
    mono HUD type, thin falling line. */
 .scroll-cue{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:90;display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 16px 7px;background:rgba(8,8,10,.72);border:1px solid rgba(255,255,255,.14);border-radius:999px;cursor:pointer;color:#fafafa;font-family:'Courier New',Courier,monospace,monospace;font-size:.64rem;letter-spacing:.34em;text-indent:.34em;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s}
-@supports((-webkit-backdrop-filter:blur(10px)) or (backdrop-filter:blur(10px))){.scroll-cue{background:rgba(8,8,10,.38);-webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%)}}
-.scroll-cue.cue-on{opacity:.62;visibility:visible;transition:opacity .45s ease}
-.scroll-cue:hover{opacity:.95}
+@supports((-webkit-backdrop-filter:blur(10px)) or (backdrop-filter:blur(10px))){.scroll-cue{-webkit-backdrop-filter:none;backdrop-filter:none}}
+.scroll-cue.cue-on{opacity:1;visibility:visible;transition:opacity .45s ease}
+.scroll-cue:hover{opacity:1}
 .scroll-cue .cue-line{display:block;width:1px;height:22px;background:linear-gradient(180deg,rgba(250,250,250,.85),rgba(250,250,250,0));animation:cue-drift 2.4s ease-in-out infinite}
 @keyframes cue-drift{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(5px);opacity:1}}
 html.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.8,.3,1)}
