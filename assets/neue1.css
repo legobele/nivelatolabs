@@ -1,0 +1,16 @@
+/* Neue 1.0 shared layer: Arial Black Italic display type, offset-bars mark */
+@font-face{font-family:'Archivo Black';src:url('/assets/fonts/ArchivoBlack-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo Nivelato';src:url('/assets/fonts/1-Archivo-Italic.ttf') format('truetype');font-weight:100 900;font-stretch:62% 125%;font-style:italic;font-display:swap}
+:root{--nl-display:'Arial Black','Archivo Nivelato','Archivo Black',Arial,sans-serif}
+h1,h2,h3,.brand,.variant-wordmark,.ph-title,.card h3,.intro span,.intro-mark{font-family:var(--nl-display);font-weight:900;font-style:italic;font-stretch:78%;letter-spacing:-.01em}
+.variant-wordmark{letter-spacing:.05em}
+
+/* mobile: let wide tables scroll inside themselves instead of widening the page */
+@media (max-width:700px){.doc-table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+.variant-nav{width:auto!important;max-width:calc(100% - 24px)!important;box-sizing:border-box}
+
+/* mobile: smaller cookie cue so it covers less of the page */
+@media(max-width:640px){
+  .cookie-cue{padding:6px 16px 7px;border-radius:14px;background:rgba(10,10,12,.92)}
+  .cookie-cue-small{font-size:.66rem}.cookie-cue-big{font-size:.82rem}
+}
