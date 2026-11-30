@@ -1,0 +1,56 @@
+/* Nivelato motion: fast, stepped, early-00s. Hard cuts, no easing curves. */
+:root{--mo-fast:.09s;--mo-in:.34s}
+@keyframes mo-slam{0%{opacity:0;transform:translateX(-48px) skewX(-14deg)}60%{opacity:1;transform:translateX(6px) skewX(-14deg)}100%{opacity:1;transform:none}}
+@keyframes mo-wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes mo-tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes mo-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes mo-flash{0%{background-color:var(--nl-yellow)}100%{background-color:inherit}}
+
+/* hero: lines slam in one after another */
+.product-hero .ph-eyebrow,.product-hero .ph-title,.product-hero .ph-sub{animation:mo-slam var(--mo-in) steps(7,end) both}
+.product-hero .ph-title{animation-delay:.08s}
+.product-hero .ph-sub{animation-delay:.2s}
+
+/* product blocks: staggered hard wipes */
+.nl-block{animation:mo-wipe .3s steps(6,end) both;transition:transform var(--mo-fast) steps(2,end),box-shadow var(--mo-fast) steps(2,end)}
+.nl-block:nth-child(1){animation-delay:.28s}
+.nl-block:nth-child(2){animation-delay:.38s}
+.nl-block:nth-child(3){animation-delay:.48s}
+.nl-block:nth-child(4){animation-delay:.58s}
+.nl-block:hover,.nl-block:focus-visible{transform:translate(-5px,-5px);box-shadow:6px 6px 0 var(--nl-ink)}
+.nl-block:active{transform:translate(0,0);box-shadow:0 0 0 var(--nl-ink)}
+
+/* scroll reveals: snap in, no float */
+html.js .reveal{opacity:0;transform:translateX(-24px) skewX(-8deg);transition:opacity .01s steps(1,end),transform .22s steps(5,end)}
+html.js .reveal.in{opacity:1;transform:none}
+html.js .card.reveal:nth-child(2){transition-delay:.06s}
+html.js .card.reveal:nth-child(3){transition-delay:.12s}
+
+/* buttons and nav: instant hard hover */
+.btn,.variant-nav a{transition:transform var(--mo-fast) steps(2,end),background-color var(--mo-fast) steps(1,end),color var(--mo-fast) steps(1,end),box-shadow var(--mo-fast) steps(2,end)}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 var(--nl-ink)}
+.btn:active{transform:none;box-shadow:none}
+.variant-nav a:hover{background-color:var(--nl-yellow);color:var(--nl-ink)}
+
+/* ticker strip */
+.mo-ticker{overflow:hidden;background:var(--nl-ink);color:var(--nl-yellow);border-top:3px solid var(--nl-ink);border-bottom:3px solid var(--nl-ink);font-family:var(--nl-display);font-style:italic;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(.8rem,2vw,1.05rem);white-space:nowrap}
+.mo-ticker-track{display:inline-flex;width:max-content;padding:.55em 0;animation:mo-tick 14s steps(120,end) infinite}
+.mo-ticker-track span{padding-right:2.5em}
+.mo-ticker-track span::before{content:"\25A0";color:var(--nl-red);margin-right:1em}
+
+/* scroll cue: hard blink */
+.scroll-cue .cue-line{animation:mo-blink .9s steps(1,end) infinite}
+
+/* intro splash: shorter */
+.intro{animation-delay:.55s !important;animation-duration:.12s !important;animation-timing-function:steps(2,end) !important}
+.intro-mark,.intro span{animation-duration:.25s !important;animation-timing-function:steps(5,end) !important}
+
+@media(prefers-reduced-motion:reduce){
+ .product-hero .ph-eyebrow,.product-hero .ph-title,.product-hero .ph-sub,.nl-block,.mo-ticker-track,.scroll-cue .cue-line{animation:none !important}
+ html.js .reveal{opacity:1;transform:none;transition:none}
+ .nl-block,.btn,.variant-nav a{transition:none}
+}
+
+/* scroll cue: sits in the paper gap between the ticker and the product blocks, never on top of them */
+.mo-cuewrap{position:relative;height:0;z-index:5}
+.mo-cuewrap .scroll-cue{position:absolute;left:50%;right:auto;top:12px;bottom:auto;transform:translateX(-50%)}
