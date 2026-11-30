@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="/assets/css/chrome.css">
 
 <link rel="stylesheet" href="/assets/nl.css">
+<link rel="stylesheet" href="/assets/motion.css">
 </head>
 <body>
 <div class="intro" aria-hidden="true"><svg class="intro-mark" viewBox="-5 -5 110 110" fill="none" stroke="currentColor" stroke-width="6.5" aria-hidden="true" focusable="false"><path d="M55 20 H20 V84 H84 V43" stroke-linejoin="miter"/><path d="M80 -1 L84.5 13.5 L99 18 L84.5 22.5 L80 37 L75.5 22.5 L61 18 L75.5 13.5 Z" stroke-linejoin="bevel"/></svg><span>Nivelato Labs</span></div>
@@ -95,13 +96,14 @@
 <p class="ph-sub">+ Offset measuring software<br>for glass shops</p>
 </div>
 </section>
+<div class="mo-ticker" aria-hidden="true"><div class="mo-ticker-track"><span>Offset measuring software &nbsp; Glass shops &nbsp; Measure on site &nbsp; Sync to the shop &nbsp; Quote</span><span>Offset measuring software &nbsp; Glass shops &nbsp; Measure on site &nbsp; Sync to the shop &nbsp; Quote</span><span>Offset measuring software &nbsp; Glass shops &nbsp; Measure on site &nbsp; Sync to the shop &nbsp; Quote</span><span>Offset measuring software &nbsp; Glass shops &nbsp; Measure on site &nbsp; Sync to the shop &nbsp; Quote</span><span>Offset measuring software &nbsp; Glass shops &nbsp; Measure on site &nbsp; Sync to the shop &nbsp; Quote</span><span>Offset measuring software &nbsp; Glass shops &nbsp; Measure on site &nbsp; Sync to the shop &nbsp; Quote</span><span>Offset measuring software &nbsp; Glass shops &nbsp; Measure on site &nbsp; Sync to the shop &nbsp; Quote</span><span>Offset measuring software &nbsp; Glass shops &nbsp; Measure on site &nbsp; Sync to the shop &nbsp; Quote</span></div></div>
+<div class="mo-cuewrap"><button type="button" class="scroll-cue" aria-label="Scroll down to content">[ SCROLL ]<span class="cue-line" aria-hidden="true"></span></button></div>
 <section class="nl-blocks" aria-label="Products">
 <a class="nl-block nl-b-red" href="/nivelato/"><span class="nl-block-n">01</span><span class="nl-block-name">Nivelato</span><span class="nl-block-tag">Offset measuring software for glass shops. Measure on site, sync to the shop, quote.</span></a>
 <a class="nl-block nl-b-blue" href="/phonebench/"><span class="nl-block-n">02</span><span class="nl-block-name">PhoneBench</span><span class="nl-block-tag">A robotics AI benchmark: what agents can actually do when the work is physical.</span></a>
 <a class="nl-block nl-b-ink" href="/attune/"><span class="nl-block-n">03</span><span class="nl-block-name">Attune</span><span class="nl-block-tag">A long-horizon agent platform.</span></a>
 <a class="nl-block nl-b-yellow" href="/coil/"><span class="nl-block-n">04</span><span class="nl-block-name">COIL</span><span class="nl-block-tag">A vending machine front end.</span></a>
 </section>
-<button type="button" class="scroll-cue" aria-label="Scroll down to content">[ SCROLL ]<span class="cue-line" aria-hidden="true"></span></button>
 
 <section class="alt reveal"><div class="wrap">
 <div class="sec-kicker">What we do</div>
@@ -282,7 +284,7 @@ if(openLink){openLink.addEventListener('click',function(e){e.preventDefault();wi
 var cue=document.querySelector('.scroll-cue');if(!cue)return;
 var hero=document.querySelector('.product-hero')||document.querySelector('header')||document.querySelector('.page-head');
 var next=hero?hero.nextElementSibling:null;
-while(next&&(next.tagName==='STYLE'||next.classList.contains('scroll-cue'))){next=next.nextElementSibling;}
+while(next&&(next.tagName==='STYLE'||next.classList.contains('scroll-cue')||next.classList.contains('mo-ticker')||next.classList.contains('mo-cuewrap'))){next=next.nextElementSibling;}
 var gone=false;
 function hide(){gone=true;cue.classList.remove('cue-on');}
 var cookieBar=document.getElementById('cookie-bar');
@@ -479,4 +481,3 @@ document.addEventListener('keydown',function(e){
 </script>
 </body>
 </html>
-
