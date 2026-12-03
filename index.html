@@ -58,11 +58,9 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')bs.forEach(f
 (function(){
 var w=document.getElementById('nmw'),inp=document.getElementById('nmin'),nm=document.getElementById('nm'),ghost=document.getElementById('gh');
 var M=[
-{n:'DeepSeek V4 Flash',lab:'DeepSeek',q:'original site',c:'#38bdf8'},
-{n:'Muse Spark 1.3',lab:'Meta',q:'site, first model',c:'#60a5fa'},
-{n:'Instinct',lab:'Instinct',q:'latest',c:'#f472b6'},
-{n:'Gemma 4 E2B',lab:'Google',q:'attune base',c:'#fbbf24'},
-{n:'Qwen3.6',lab:'Qwen',q:'rsi research',c:'#a78bfa'}
+{n:'DeepSeek V4 Flash (original)',lab:'DeepSeek',q:'June-Aug 2026',c:'#38bdf8'},
+{n:'Muse Spark 1.3',lab:'Meta',q:'Sep 12-Nov 20 2026',c:'#60a5fa'},
+{n:'Instinct',lab:'Instinct',q:'Nov 21 2026 -',c:'#f472b6'}
 ];
 var hit=null,picked=false;
 function cands(x){return [x.n,x.lab].concat(x.q.split(/[\s,]+/).filter(Boolean))}
