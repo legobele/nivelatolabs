@@ -1,24 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nivelatolabs.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://nivelatolabs.com/products/</loc><priority>0.9</priority></url>
-  <url><loc>https://nivelatolabs.com/nivelato/</loc><priority>0.8</priority></url>
-  <url><loc>https://nivelatolabs.com/about/</loc><priority>0.8</priority></url>
-  <url><loc>https://nivelatolabs.com/about/mission/</loc><priority>0.7</priority></url>
-  <url><loc>https://nivelatolabs.com/about/vision/</loc><priority>0.7</priority></url>
-  <url><loc>https://nivelatolabs.com/about/values/</loc><priority>0.7</priority></url>
-  <url><loc>https://nivelatolabs.com/team/</loc><priority>0.7</priority></url>
-  <url><loc>https://nivelatolabs.com/phonebench/</loc><priority>0.8</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/</loc><priority>0.8</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/au1/</loc><priority>0.7</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/au1/mini/</loc><priority>0.6</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/au1/au1/</loc><priority>0.6</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/au1/pro/</loc><priority>0.6</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/au1-fortissimo/</loc><priority>0.6</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/a1/</loc><priority>0.7</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/a1/chat/</loc><priority>0.6</priority></url>
-  <url><loc>https://nivelatolabs.com/attune/a1/pro/</loc><priority>0.6</priority></url>
-  <url><loc>https://nivelatolabs.com/how/</loc><priority>0.6</priority></url>
-  <url><loc>https://nivelatolabs.com/pricing/</loc><priority>0.6</priority></url>
-  <url><loc>https://nivelatolabs.com/contact/</loc><priority>0.5</priority></url>
+  <url><loc>https://nivelatolabs.com/privacy/</loc><priority>0.3</priority></url>
 </urlset>
