@@ -87,3 +87,13 @@ body.home img{filter:none}
 .badge,[class*="popular"],.tier .tag,.tier-flag{background:transparent!important;color:var(--fg)!important;border:1px solid #3a3a3a!important;font-family:ui-monospace,Menlo,monospace!important}
 .variant-menu,.variant-sheet{background:#0a0a0a!important;border-color:var(--line)!important;box-shadow:none!important}
 .variant-menu a,.variant-row{font-family:ui-sans-serif,-apple-system,"Inter",Arial,sans-serif!important;font-style:normal!important;font-weight:500!important;letter-spacing:0!important;text-transform:none!important;color:var(--fg)!important}
+
+/* ===== single-page home: text that turns out to be interactive ===== */
+.tx{font:inherit;letter-spacing:inherit;color:var(--fg);background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:#6b6b6b;transition:text-decoration-color .15s}
+.tx:hover,.tx:focus-visible,.tx[aria-expanded="true"]{text-decoration-color:var(--fg);outline:0}
+.more{color:var(--mut)}
+.more.in{animation:min-in .45s ease both}
+.more[hidden]{display:none}
+body.home nav.foot a{color:var(--mut)!important}
+/* kept utility pages (privacy, support, get, contact, pricing, pr): no site menu, the rest of the site is gone */
+body:not(.home) .variant-menu,body:not(.home) .variant-menu-button{display:none!important}
