@@ -26,11 +26,25 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="stylesheet" href="/assets/neue1.css">
+<style>
+#nmw{position:relative;display:inline-block}
+#nm{cursor:pointer;outline:0;color:var(--fg);font-weight:600}
+#nm:hover,#nm:focus-visible{text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.22em}
+#nmin{display:none;font:inherit;font-weight:600;letter-spacing:inherit;color:var(--fg);background:transparent;border:0;border-bottom:1px solid var(--fg);border-radius:0;padding:0;margin:0;outline:0;width:3.4em;transition:border-color .25s,color .25s;animation:nmf .25s ease both}
+#nmw.open #nm{display:none}
+#nmw.open #nmin{display:inline-block}
+#gh{display:none;position:absolute;left:0;top:0;white-space:pre;pointer-events:none;font:inherit;font-weight:600;letter-spacing:inherit;border-bottom:1px solid transparent}
+#gh i{font-style:normal;color:transparent}
+#gh u{text-decoration:none;color:#5a5a5a}
+#nmw.open #gh{display:block}
+@keyframes nmf{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#nmin{animation:none}}
+</style>
 </head>
 <body class="home">
 <main>
 <h1><a href="/">Nivelato Labs</a></h1>
-<p id="copy">Nivelato Labs makes <button class="tx" type="button" aria-expanded="false" aria-controls="m-soft">measuring software</button><span class="more" id="m-soft" hidden>: capture offsets and field measurements on site, sync them to the shop, turn them into quotes. <a href="https://login.nivelatolabs.com">Log in</a>. Shops interested in the pilot can email <a href="mailto:lebron@nivelatolabs.com">lebron@nivelatolabs.com</a>; in Puerto Rico, <a href="https://apply.nivelatolabs.com/pr/company">solicitar una cuenta</a></span> for glass shops, and does <button class="tx" type="button" aria-expanded="false" aria-controls="m-res">independent AI research</button><span class="more" id="m-res" hidden>: small models that improve themselves, shared on <a href="https://huggingface.co/bnjlebron">Hugging Face</a>, and PhoneBench, a benchmark where a model has to repair a phone with a robot arm (<a href="https://github.com/legobele/phonebench">source</a>)</span>. <button class="tx" type="button" aria-expanded="false" aria-controls="m-who">One person</button><span class="more" id="m-who" hidden>: Benj Lebron, in San Juan, Puerto Rico. <a href="mailto:lebron@nivelatolabs.com">lebron@nivelatolabs.com</a></span> runs it.</p>
+<p id="copy"><span id="nmw"><b id="nm" tabindex="0" role="button" aria-label="models">Nivelato Labs</b><input id="nmin" autocomplete="off" spellcheck="false" placeholder="Nivelato Labs" aria-label="filter models"><span id="gh"><i></i><u></u></span></span> makes <button class="tx" type="button" aria-expanded="false" aria-controls="m-soft">measuring software</button><span class="more" id="m-soft" hidden>: capture offsets and field measurements on site, sync them to the shop, turn them into quotes. <a href="https://login.nivelatolabs.com">Log in</a>. Shops interested in the pilot can email <a href="mailto:lebron@nivelatolabs.com">lebron@nivelatolabs.com</a>; in Puerto Rico, <a href="https://apply.nivelatolabs.com/pr/company">solicitar una cuenta</a></span> for glass shops, and does <button class="tx" type="button" aria-expanded="false" aria-controls="m-res">independent AI research</button><span class="more" id="m-res" hidden>: small models that improve themselves, shared on <a href="https://huggingface.co/bnjlebron">Hugging Face</a>, and PhoneBench, a benchmark where a model has to repair a phone with a robot arm (<a href="https://github.com/legobele/phonebench">source</a>)</span>. <button class="tx" type="button" aria-expanded="false" aria-controls="m-who">One person</button><span class="more" id="m-who" hidden>: Benj Lebron, in San Juan, Puerto Rico. <a href="mailto:lebron@nivelatolabs.com">lebron@nivelatolabs.com</a></span> runs it.</p>
 <nav class="foot" aria-label="Legal and help"><a href="/privacy/">Privacy</a><a href="https://github.com/legobele">GitHub</a></nav>
 </main>
 <script>
@@ -38,6 +52,36 @@
 function set(b,open){var m=document.getElementById(b.getAttribute('aria-controls'));b.setAttribute('aria-expanded',open?'true':'false');if(open){m.hidden=false;m.classList.remove('in');void m.offsetWidth;m.classList.add('in')}else{m.hidden=true}}
 bs.forEach(function(b){b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')!=='true';bs.forEach(function(o){if(o!==b)set(o,false)});set(b,open)})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')bs.forEach(function(o){set(o,false)})});
+})();
+</script>
+<script>
+(function(){
+var w=document.getElementById('nmw'),inp=document.getElementById('nmin'),nm=document.getElementById('nm'),ghost=document.getElementById('gh');
+var M=[
+{n:'DeepSeek V4 Flash',lab:'DeepSeek',q:'original site',c:'#38bdf8'},
+{n:'Muse Spark 1.3',lab:'Meta',q:'site, first model',c:'#60a5fa'},
+{n:'Instinct',lab:'Instinct',q:'latest',c:'#f472b6'},
+{n:'Gemma 4 E2B',lab:'Google',q:'attune base',c:'#fbbf24'},
+{n:'Qwen3.6',lab:'Qwen',q:'rsi research',c:'#a78bfa'}
+];
+var hit=null,picked=false;
+function cands(x){return [x.n,x.lab].concat(x.q.split(/[\s,]+/).filter(Boolean))}
+function draw(){var v=inp.value,q=v.trim().toLowerCase(),rest='';hit=null;
+ if(q){outer:for(var i=0;i<M.length;i++){var cs=cands(M[i]);for(var j=0;j<cs.length;j++){var c=cs[j],l=c.toLowerCase();if((l.indexOf(q)===0&&c.length>q.length)||l===q){hit={x:M[i],c:c};rest=c.slice(q.length);break outer}}}}
+ ghost.firstChild.textContent=v;ghost.lastChild.textContent=rest;
+ inp.style.width=Math.max(3.4,(v.length+rest.length)*0.58+0.6)+'em'}
+function open(){w.classList.add('open');inp.value='';draw();inp.focus()}
+function close(){if(picked)return;w.classList.remove('open');inp.value='';inp.style.width='';ghost.firstChild.textContent='';ghost.lastChild.textContent=''}
+function pick(x){picked=true;inp.value=x.n;inp.style.color=x.c;inp.style.borderBottomColor=x.c;draw();inp.blur()}
+function unpick(){picked=false;inp.style.color='';inp.style.borderBottomColor=''}
+function accept(){if(hit){inp.value=hit.c;pick(hit.x)}}
+nm.addEventListener('click',open);
+nm.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+inp.addEventListener('input',function(){if(picked)unpick();draw()});
+inp.addEventListener('keydown',function(e){
+ if(e.key==='Escape'){picked=false;unpick();close();return}
+ if(e.key==='Tab'||e.key==='Enter'||(e.key==='ArrowRight'&&inp.selectionStart===inp.value.length)){if(hit){e.preventDefault();accept()}else if(e.key==='Tab')close()}});
+document.addEventListener('mousedown',function(e){if(!w.contains(e.target))close()});
 })();
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ba83c66be7af41d899cb499dfa1442c8"}'></script>
