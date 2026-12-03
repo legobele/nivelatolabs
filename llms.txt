@@ -5,6 +5,7 @@
 ## Pages
 
 - [Home](https://nivelatolabs.com/): one page; click the underlined phrases to expand them
+- [Attune](https://nivelatolabs.com/attune/): Attune, an AI agent app, and its three Au1 models; in the lab, not released
 - [Privacy](https://nivelatolabs.com/privacy/): privacy policy for the Nivelato web app
 
 Contact: lebron@nivelatolabs.com

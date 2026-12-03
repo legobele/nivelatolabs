@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{if('scrollRestoration' in history){history.scrollRestoration='manual'}if(!window.location.hash){window.scrollTo(0,0);document.addEventListener('DOMContentLoaded',function(){if(!window.__nlUserScroll){window.scrollTo(0,0)}});window.addEventListener('scroll',function(){window.__nlUserScroll=1},{once:true,passive:true})}}catch(e){}try{if(sessionStorage.getItem('nl-intro-seen')){document.documentElement.classList.add('intro-seen')}else{sessionStorage.setItem('nl-intro-seen','1')}}catch(e){document.documentElement.classList.add('intro-seen')}</script>
+<title>Attune · Nivelato Labs</title>
+<meta name="description" content="Attune is an AI agent app from Nivelato Labs that runs language models on your own machine. It is in the lab and not yet released.">
+<link rel="canonical" href="https://nivelatolabs.com/attune/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nivelato Labs">
+<meta property="og:title" content="Attune · Nivelato Labs">
+<meta property="og:description" content="Attune is an AI agent app from Nivelato Labs that runs language models on your own machine. It is in the lab and not yet released.">
+<meta property="og:url" content="https://nivelatolabs.com/attune/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Nivelato Labs">
+<meta name="twitter:description" content="Attune is an AI agent app from Nivelato Labs that runs language models on your own machine. It is in the lab and not yet released.">
+
+<link rel="alternate" type="text/markdown" title="AGENTS.md" href="/AGENTS.md">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="/assets/neue1.css">
+<style>
+#nmw{position:relative;display:inline-block}
+#nm{cursor:pointer;outline:0;color:var(--fg);font-weight:600}
+#nm:hover,#nm:focus-visible{text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:.22em}
+#nmin{display:none;font:inherit;font-weight:600;letter-spacing:inherit;color:var(--fg);background:transparent;border:0;border-bottom:1px solid var(--fg);border-radius:0;padding:0;margin:0;outline:0;width:3.4em;transition:border-color .25s,color .25s;animation:nmf .25s ease both}
+#nmw.open #nm{display:none}
+#nmw.open #nmin{display:inline-block}
+#gh{display:none;position:absolute;left:0;top:0;white-space:pre;pointer-events:none;font:inherit;font-weight:600;letter-spacing:inherit;border-bottom:1px solid transparent}
+#gh i{font-style:normal;color:transparent}
+#gh u{text-decoration:none;color:#5a5a5a}
+#nmw.open #gh{display:block}
+@keyframes nmf{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#nmin{animation:none}}
+</style>
+<style>
+.models{margin:36px 0 8px}
+.models section{margin:0 0 30px}
+body.home .models h2{font-size:clamp(22px,4.2vw,30px);font-weight:600;color:var(--fg);letter-spacing:-.02em;line-height:1.3;margin:0 0 6px}
+body.home .models h2 span{font-size:15px;font-weight:500;color:var(--mut);letter-spacing:.02em;margin-left:10px}
+body.home .models p{margin:0;font-size:19px;line-height:1.6;color:var(--mut)}
+body.home p.more{font-size:17px;line-height:1.7;color:var(--mut);margin:28px 0 0}
+</style>
+</head>
+<body class="home">
+<main>
+<h1><a href="/">Nivelato Labs</a> / Attune</h1>
+<p id="copy">Attune is an app for working with AI models on your own computer. It runs three models, called <b>Au1</b>, and sends each task to the one that fits.</p>
+<div class="models">
+<section>
+<h2>Au1 Piano <span>2B</span></h2>
+<p>The router. It is always loaded, reads each task and sends it to the right model, including a cloud model when the local engine is away.</p>
+</section>
+<section>
+<h2>Au1 Forte <span>9B</span></h2>
+<p>The everyday model. Quick enough for conversation, strong enough for planning, and tuned to how you work.</p>
+</section>
+<section>
+<h2>Au1 Fortissimo <span>27B</span></h2>
+<p>The long-horizon model, for tasks that take hours. It keeps hold of the task from start to finish and checks its own work as it goes.</p>
+</section>
+</div>
+<p class="more">Au1 does its reasoning internally instead of writing it out as text. That internal space is called latent space: the model's own numbers rather than words. The idea builds on earlier research on reasoning in latent space, such as <a href="https://arxiv.org/abs/2412.06769">Coconut</a> (Chain of Continuous Thought, Hao et al., Meta, 2024), and similar work. Attune can still show you the reasoning when you ask. In the app you talk to a model in a chat, and when you want more you can open up what it is doing, step by step, down to a single token you can stop, replay or steer. The app learns where on that range you like to work.</p>
+<p class="more">Everything runs locally first. Attune Desktop bundles a fork of llama.cpp by Nanbeige to run the models on your machine. Attune is in the lab and not released yet. Full specifications, benchmarks and release dates are withheld until the models ship. Questions: <a href="mailto:lebron@nivelatolabs.com">lebron@nivelatolabs.com</a>.</p>
+<nav class="foot" aria-label="Legal and help"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="https://github.com/legobele">GitHub</a></nav>
+</main>
+</body>
+</html>
