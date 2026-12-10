@@ -5,7 +5,7 @@
 ## Pages
 
 - [Home](https://nivelatolabs.com/): one page; click the underlined phrases to expand them
-- [Attune-Au1](https://nivelatolabs.com/attune/): A model that estimates how long a task would take a person. The model is out; the Attune app is not.
+- [Attune-Au1](https://nivelatolabs.com/attune/): A model that estimates how long a task would take a person.
 - [Privacy](https://nivelatolabs.com/privacy/): privacy policy for the Nivelato web app
 
 Contact: lebron@nivelatolabs.com
