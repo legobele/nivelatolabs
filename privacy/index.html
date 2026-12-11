@@ -248,13 +248,13 @@ body.variant-menu-open .variant-menu-inner{animation:niv-mo-menu-in var(--niv-mo
     <a href="/" data-i18n="nav.home" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Home</a>
     <button type="button" class="variant-row variant-drill" data-drill="products"><span class="variant-row-label" data-i18n="nav.products">Products</span><span class="variant-drill-chev" aria-hidden="true">›</span></button>
     <button type="button" class="variant-row variant-drill" data-drill="about"><span class="variant-row-label" data-i18n="nav.about">About</span><span class="variant-drill-chev" aria-hidden="true">›</span></button>
-    <a href="/contact/" data-i18n="nav.contact" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Contact</a>
+    <a href="mailto:lebron@nivelatolabs.com" data-i18n="nav.contact" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Contact</a>
     <div class="variant-menu-actions">
           <div class="variant-lang" id="variant-lang">
             <button class="variant-lang-current" type="button" aria-expanded="false" aria-controls="variant-lang-list"><span class="variant-lang-current-label">English</span><span class="variant-lang-chev" aria-hidden="true">▾</span></button>
             <div class="variant-lang-list" id="variant-lang-list" role="listbox" aria-label="Language" hidden></div>
           </div>
-          <a class="btn variant-menu-action" href="/get/" data-i18n="nav.get" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Get Nivelato</a>
+          <a class="btn variant-menu-action" href="https://apply.nivelatolabs.com/pr/company" data-i18n="nav.apply" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Apply in Puerto Rico</a>
           <a class="btn ghost variant-menu-action" href="https://login.nivelatolabs.com" data-i18n="nav.login" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Log in</a>
         </div>
     </div>
@@ -263,25 +263,20 @@ body.variant-menu-open .variant-menu-inner{animation:niv-mo-menu-in var(--niv-mo
     <div class="variant-menu-inner">
     <button type="button" class="variant-row variant-back" data-back><span class="variant-back-chev" aria-hidden="true">‹</span><span data-i18n="nav.products">Products</span></button>
     <button type="button" class="variant-row variant-drill" data-drill="nivelato"><span class="variant-row-label" data-i18n="nav.sub.nivelato">Nivelato</span><span class="variant-drill-chev" aria-hidden="true">›</span></button>
-    <a href="/phonebench/" data-i18n="nav.sub.phonebench" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">PhoneBench</a>
+    <a href="https://github.com/legobele/phonebench" data-i18n="nav.sub.phonebench" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">PhoneBench</a>
     </div>
     </div>
     <div class="variant-panel" data-panel="nivelato">
     <div class="variant-menu-inner">
     <button type="button" class="variant-row variant-back" data-back><span class="variant-back-chev" aria-hidden="true">‹</span><span data-i18n="nav.sub.nivelato">Nivelato</span></button>
-    <a href="/nivelato/" data-i18n="nav.sub.overview" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Overview</a>
-    <a href="/nivelato/#pricing" data-i18n="nav.sub.pricing" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Pricing</a>
-    <a href="/nivelato/#get" data-i18n="nav.get" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Get Nivelato</a>
+    <a href="/#measuring-software" data-i18n="nav.sub.overview" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Overview</a>
+    <a href="https://apply.nivelatolabs.com/pr/company" data-i18n="nav.apply" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Apply in Puerto Rico</a>
     </div>
     </div>
     <div class="variant-panel" data-panel="about">
     <div class="variant-menu-inner">
     <button type="button" class="variant-row variant-back" data-back><span class="variant-back-chev" aria-hidden="true">‹</span><span data-i18n="nav.about">About</span></button>
-    <a href="/about/" data-i18n="nav.about" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">About</a>
-    <a href="/about/mission/" data-i18n="nav.sub.mission" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Mission</a>
-    <a href="/about/vision/" data-i18n="nav.sub.vision" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Vision</a>
-    <a href="/about/values/" data-i18n="nav.sub.values" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Core Values</a>
-    <a href="/team/" data-i18n="nav.team" onclick="document.body.classList.remove('variant-menu-open');document.querySelector('.variant-menu-button').setAttribute('aria-expanded','false')">Team</a>
+    <a href="/#one-person" data-i18n="nav.about">About</a>
     </div>
     </div>
   </div>
@@ -372,6 +367,7 @@ const I18N = {
     "nav.team": "Team",
     "nav.contact": "Contact",
     "nav.get": "Get Nivelato",
+    "nav.apply": "Apply in Puerto Rico",
     "nav.login": "Log in",
     "nav.sub.nivelato": "Nivelato",
     "nav.sub.phonebench": "PhoneBench",
@@ -435,6 +431,7 @@ const I18N = {
     "nav.team": "Equipo",
     "nav.contact": "Contacto",
     "nav.get": "Descargar Nivelato",
+    "nav.apply": "Solicitar en Puerto Rico",
     "nav.login": "Iniciar sesión",
     "nav.sub.nivelato": "Nivelato",
     "nav.sub.phonebench": "PhoneBench",
