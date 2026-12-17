@@ -39,7 +39,7 @@
 <li><strong>2.1x higher score debugging messy logs</strong><p>Given raw broken logs, a vague prompt, and a research skill, Attune-Au1.5 scores 4.59/10 compared to 2.19/10 for the base model (2.94/10 base with the skill, 2.66/10 Attune-Au1.5 without it).</p></li>
 <li><strong>+64% and +19% in live 3-round code loops</strong><p>Given three rounds to write Python, read real test output, and rewrite it, the base model made 0% progress across 5 environments. Attune-Au1.5 beat the starter code on 2 of 5: +64% on anomaly detection ML and +19% on time-series forecasting.</p></li>
 <li><strong>2.5x higher exact engineering checks</strong><p>Passes 13.9% of verifiable engineering diagnostics vs 5.6% for the base model at a tight 384-token cap, climbing to 36.1% with a 768-token budget.</p></li>
-<li><strong>Weights and generation budget</strong><p>Released as a standalone 33-shard FP8 model and a 154 MB <code>llama.cpp</code> GGUF LoRA adapter. Set <code>max_tokens &gt;= 1024</code> so step-by-step reasoning is not cut off early.</p></li>
+<li><strong>Weights and generation budget</strong><p>Released as a standalone 33-shard FP8 model and a 154 MB <code>llama.cpp</code> GGUF LoRA adapter. Use <code>max_tokens = 8,192–16,384</code> for normal coding and reasoning, and <code>16,384–32,768</code> for open-ended research loops, so step-by-step thinking is not cut off early.</p></li>
 </ul>
 <div class="au-visuals">
 <img src="/assets/attune-au1-5/still-a.png" alt="Bar chart showing Attune-Au1.5 with a research skill scoring 4.59 out of 10 on messy log debugging versus 2.19 for Base Qwen4" loading="lazy">
