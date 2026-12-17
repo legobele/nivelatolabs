@@ -6,6 +6,7 @@
 
 - [Home](https://nivelatolabs.com/): one page; click the underlined phrases to expand them
 - [Attune-Au1](https://nivelatolabs.com/attune/): A model that estimates how long a task would take a person.
+- [Attune-Au1.5](https://nivelatolabs.com/attune-au1-5/): Tuned Qwen4-35B-A3B model for debugging broken logs and iterative self-improving code loops.
 - [Experiments](https://nivelatolabs.com/experiments/): QGI kiosks, NV Dash and Rack Room.
 - [Privacy](https://nivelatolabs.com/privacy/): privacy policy for the Nivelato web app
 

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{if('scrollRestoration' in history){history.scrollRestoration='manual'}if(!window.location.hash){window.scrollTo(0,0);document.addEventListener('DOMContentLoaded',function(){if(!window.__nlUserScroll){window.scrollTo(0,0)}});window.addEventListener('scroll',function(){window.__nlUserScroll=1},{once:true,passive:true})}}catch(e){}try{if(sessionStorage.getItem('nl-intro-seen')){document.documentElement.classList.add('intro-seen')}else{sessionStorage.setItem('nl-intro-seen','1')}}catch(e){document.documentElement.classList.add('intro-seen')}</script>
+<title>Attune-Au1.5 · Nivelato Labs</title>
+<meta name="description" content="Attune-Au1.5 tunes 0.05% of Qwen4-35B-A3B on one 24 GB GPU to debug broken logs and improve code across live test rounds.">
+<link rel="canonical" href="https://nivelatolabs.com/attune-au1-5/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nivelato Labs">
+<meta property="og:title" content="Attune-Au1.5 · Nivelato Labs">
+<meta property="og:description" content="Attune-Au1.5 tunes 0.05% of Qwen4-35B-A3B on one 24 GB GPU to debug broken logs and improve code across live test rounds.">
+<meta property="og:url" content="https://nivelatolabs.com/attune-au1-5/">
+<meta property="og:image" content="https://nivelatolabs.com/assets/attune-au1-5/still-c.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Attune-Au1.5 · Nivelato Labs">
+<meta name="twitter:description" content="Attune-Au1.5 tunes 0.05% of Qwen4-35B-A3B on one 24 GB GPU to debug broken logs and improve code across live test rounds.">
+<meta name="twitter:image" content="https://nivelatolabs.com/assets/attune-au1-5/still-c.png">
+<link rel="alternate" type="text/markdown" title="AGENTS.md" href="/AGENTS.md">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="/assets/neue1.css">
+<style>
+.au-list{padding:0;margin:36px 0 0;list-style:none}
+.au-list li{border-top:1px solid var(--line);padding:16px 0}
+.au-list strong{display:block;font-size:18px;font-weight:600;color:var(--fg);margin-bottom:4px}
+.au-list p{margin:0;font-size:16px;line-height:1.6;color:var(--body)}
+.au-list code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:var(--fg)}
+.au-visuals{margin:32px 0 0;display:grid;gap:18px}
+.au-visuals img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px}
+</style>
+</head>
+<body class="home">
+<main>
+<h1><a href="/">Nivelato Labs</a> / Attune-Au1.5</h1>
+<p id="copy">We tuned 0.05% of Qwen4-35B-A3B on one 24 GB GPU so it can debug broken logs and improve its own code across live test rounds. Get <a href="https://huggingface.co/bnjlebron/Attune-Au1.5">Attune-Au1.5 on Hugging Face</a>, the <a href="https://github.com/legobele/llama.cpp/tree/attune-au1">llama.cpp runner</a>, or the <a href="https://huggingface.co/datasets/bnjlebron/attune-rsi-corpus-v1">training dataset</a>.</p>
+<ul class="au-list">
+<li><strong>2.1x higher score debugging messy logs</strong><p>Given raw broken logs, a vague prompt, and a research skill, Attune-Au1.5 scores 4.59/10 compared to 2.19/10 for the base model (2.94/10 base with the skill, 2.66/10 Attune-Au1.5 without it).</p></li>
+<li><strong>+64% and +19% in live 3-round code loops</strong><p>Given three rounds to write Python, read real test output, and rewrite it, the base model made 0% progress across 5 environments. Attune-Au1.5 beat the starter code on 2 of 5: +64% on anomaly detection ML and +19% on time-series forecasting.</p></li>
+<li><strong>2.5x higher exact engineering checks</strong><p>Passes 13.9% of verifiable engineering diagnostics vs 5.6% for the base model at a tight 384-token cap, climbing to 36.1% with a 768-token budget.</p></li>
+<li><strong>Weights and generation budget</strong><p>Released as a standalone 33-shard FP8 model and a 154 MB <code>llama.cpp</code> GGUF LoRA adapter. Set <code>max_tokens &gt;= 1024</code> so step-by-step reasoning is not cut off early.</p></li>
+</ul>
+<div class="au-visuals">
+<img src="/assets/attune-au1-5/still-a.png" alt="Bar chart showing Attune-Au1.5 with a research skill scoring 4.59 out of 10 on messy log debugging versus 2.19 for Base Qwen4" loading="lazy">
+<img src="/assets/attune-au1-5/still-b.png" alt="Chart showing Attune-Au1.5 improving +64% on live anomaly detection ML and +19% on time-series forecasting versus 0% for Base Qwen4" loading="lazy">
+<img src="/assets/attune-au1-5/still-c.png" alt="Summary comparison across live 3-round code loop, messy log debugging, and verifiable engineering diagnostics" loading="lazy">
+</div>
+<nav class="foot" aria-label="Legal and help"><a href="/">Home</a><a href="/attune/">Attune-Au1</a><a href="/experiments/">Experiments</a><a href="/privacy/">Privacy</a><a href="https://github.com/legobele">GitHub</a></nav>
+</main>
+</body>
+</html>
