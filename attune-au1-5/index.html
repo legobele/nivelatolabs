@@ -12,11 +12,11 @@
 <meta property="og:title" content="Attune-Au1.5 · Nivelato Labs">
 <meta property="og:description" content="Attune-Au1.5 tunes 0.05% of Qwen4-35B-A3B on one 24 GB GPU to debug broken logs and improve code across live test rounds.">
 <meta property="og:url" content="https://nivelatolabs.com/attune-au1-5/">
-<meta property="og:image" content="https://nivelatolabs.com/assets/attune-au1-5/still-c.png">
+<meta property="og:image" content="https://nivelatolabs.com/assets/attune-au1-5/attune_au1_5_rsi_opencode.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Attune-Au1.5 · Nivelato Labs">
 <meta name="twitter:description" content="Attune-Au1.5 tunes 0.05% of Qwen4-35B-A3B on one 24 GB GPU to debug broken logs and improve code across live test rounds.">
-<meta name="twitter:image" content="https://nivelatolabs.com/assets/attune-au1-5/still-c.png">
+<meta name="twitter:image" content="https://nivelatolabs.com/assets/attune-au1-5/attune_au1_5_rsi_opencode.png">
 <link rel="alternate" type="text/markdown" title="AGENTS.md" href="/AGENTS.md">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a0a0a">
@@ -34,6 +34,7 @@
 <body class="home">
 <main>
 <h1><a href="/">Nivelato Labs</a> / Attune-Au1.5</h1>
+<p style="font-size:15px;margin:-16px 0 24px;color:var(--mut)">Newer flagship available: <a href="/attune-au2/">Attune-Au2</a> (100% 102.9k coding, non-causal llama-duplex, 10/10 zero work-begging).</p>
 <p id="copy">We tuned 0.05% of Qwen4-35B-A3B on one 24 GB GPU so it can debug broken logs and improve its own code across live test rounds. Get <a href="https://huggingface.co/bnjlebron/Attune-Au1.5">Attune-Au1.5 on Hugging Face</a>, the <a href="https://github.com/legobele/llama.cpp/tree/attune-au1">llama.cpp runner</a>, or the <a href="https://huggingface.co/datasets/bnjlebron/attune-rsi-corpus-v1">training dataset</a>.</p>
 <ul class="au-list">
 <li><strong>2.1x higher score debugging messy logs</strong><p>Given raw broken logs, a vague prompt, and a research skill, Attune-Au1.5 scores 4.59/10 compared to 2.19/10 for the base model (2.94/10 base with the skill, 2.66/10 Attune-Au1.5 without it).</p></li>
@@ -42,11 +43,10 @@
 <li><strong>Weights, context, and generation budget</strong><p>Released as a standalone 33-shard FP8 model and a 154 MB <code>llama.cpp</code> GGUF LoRA adapter. For real coding and self-improvement sessions, run with a 128k–262k context window (<code>-c 131072</code> or <code>262144</code>, taking advantage of Qwen4's 3:1 Gated DeltaNet constant-memory layers) and <code>max_tokens = 16,384–65,536+</code>. The 384–768 token limits in the tables above were speed-constrained benchmark stress tests, not production settings.</p></li>
 </ul>
 <div class="au-visuals">
-<img src="/assets/attune-au1-5/still-a.png" alt="Bar chart showing Attune-Au1.5 with a research skill scoring 4.59 out of 10 on messy log debugging versus 2.19 for Base Qwen4" loading="lazy">
-<img src="/assets/attune-au1-5/still-b.png" alt="Chart showing Attune-Au1.5 improving +64% on live anomaly detection ML and +19% on time-series forecasting versus 0% for Base Qwen4" loading="lazy">
-<img src="/assets/attune-au1-5/still-c.png" alt="Summary comparison across live 3-round code loop, messy log debugging, and verifiable engineering diagnostics" loading="lazy">
+<div style="background:#fafafa;border:1px solid var(--line);border-radius:10px;padding:10px"><img src="/assets/attune-au1-5/attune_au1_5_rsi_opencode.svg" alt="Attune-Au1.5 vs Base Qwen4-35B-A3B across closed-ended, open-ended, and vague-harness RSI benchmarks" style="border:0;border-radius:4px" loading="lazy"></div>
+<div style="background:#fafafa;border:1px solid var(--line);border-radius:10px;padding:10px"><img src="/assets/attune-au1-5/attune_au1_5_train_and_o1.svg" alt="Attune-Au1.5 training convergence and live 3-round autonomous RSI gains" style="border:0;border-radius:4px" loading="lazy"></div>
 </div>
-<nav class="foot" aria-label="Legal and help"><a href="/">Home</a><a href="/attune/">Attune-Au1</a><a href="/experiments/">Experiments</a><a href="/privacy/">Privacy</a><a href="https://github.com/legobele">GitHub</a></nav>
+<nav class="foot" aria-label="Legal and help"><a href="/">Home</a><a href="/attune-au2/">Attune-Au2</a><a href="/attune/">Attune-Au1</a><a href="/experiments/">Experiments</a><a href="/privacy/">Privacy</a><a href="https://github.com/legobele">GitHub</a></nav>
 </main>
 </body>
 </html>

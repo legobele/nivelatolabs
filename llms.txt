@@ -5,6 +5,7 @@
 ## Pages
 
 - [Home](https://nivelatolabs.com/): one page; click the underlined phrases to expand them
+- [Attune-Au2](https://nivelatolabs.com/attune-au2/): Flagship open-weight model for 100k+ coding, non-causal llama-duplex thinking, and recursive self-improvement (trained end-to-end on CPU for $0.00).
 - [Attune-Au1](https://nivelatolabs.com/attune/): A model that estimates how long a task would take a person.
 - [Attune-Au1.5](https://nivelatolabs.com/attune-au1-5/): Tuned Qwen4-35B-A3B model for debugging broken logs and iterative self-improving code loops.
 - [Experiments](https://nivelatolabs.com/experiments/): QGI kiosks, NV Dash and Rack Room.
