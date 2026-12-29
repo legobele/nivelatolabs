@@ -12,3 +12,4 @@
 - [Privacy](https://nivelatolabs.com/privacy/): privacy policy for the Nivelato web app
 
 Contact: lebron@nivelatolabs.com
+- [Tiendas en línea](https://nivelatolabs.com/#tiendas): one unified Nivelato shop system (tienda en línea, catálogo con inventario, pedidos, Bre-B/efectivo, asistente en español, panel, escaneo de códigos de barras), personalized and integrated with what the shop already uses. Granja Mordisco (/gmordisco/) is the live example. Start by email: lebron@nivelatolabs.com.
