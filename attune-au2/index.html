@@ -77,9 +77,9 @@ body.home main{max-width:960px;padding:10vh 28px 12vh}
 </head>
 <body class="home">
 <main>
-<h1><a href="/">Nivelato Labs</a> / Attune-Au2</h1>
-<p style="border:1px solid #7a2e2e;background:#1a0f0f;color:#f0d9d9;padding:16px 18px;border-radius:10px;font-size:16px;line-height:1.6"><strong>RECALLED — December 18, 2026.</strong> Attune-Au2 is withdrawn. It was trained on a recursive self-improvement dataset with repetition patterns that can cause random looping and training-data regurgitation on long agent runs. Do not use it for agent or long-horizon work. A replacement will only be released after a filtered retrain and long-run loop testing.</p>
-<p id="copy">Attune-Au2 was released December 17, 2026 and recalled the next day after random looping on long tool-harness runs could not reliably be stopped. Short prompts were clean in controlled tests; that does not make it safe for long-horizon use. The Hugging Face repository remains available for reproducibility only: <a href="https://huggingface.co/nivelatolabs/Attune-Au2">nivelatolabs/Attune-Au2</a>.</p>
+<h1><a href="/">Nivelato Labs</a> / <span data-i18n="au2.h1">Attune-Au2</span></h1>
+<p data-i18n="au2.notice" style="border:1px solid #7a2e2e;background:#1a0f0f;color:#f0d9d9;padding:16px 18px;border-radius:10px;font-size:16px;line-height:1.6"><strong>RECALLED — December 18, 2026.</strong> Attune-Au2 is withdrawn. It was trained on a recursive self-improvement dataset with repetition patterns that can cause random looping and training-data regurgitation on long agent runs. Do not use it for agent or long-horizon work. A replacement will only be released after a filtered retrain and long-run loop testing.</p>
+<p id="copy" data-i18n="au2.copy">Attune-Au2 was released December 17, 2026 and recalled the next day after random looping on long tool-harness runs could not reliably be stopped. Short prompts were clean in controlled tests; that does not make it safe for long-horizon use. The Hugging Face repository remains available for reproducibility only: <a href="https://huggingface.co/nivelatolabs/Attune-Au2">nivelatolabs/Attune-Au2</a>.</p>
 <nav class="foot" aria-label="Legal and help">
   <a href="/">Home</a>
   <a href="/attune-au1-5/">Attune-Au1.5</a>
@@ -111,5 +111,7 @@ body.home main{max-width:960px;padding:10vh 28px 12vh}
   });
 })();
 </script>
+<nav class="foot lang-switch" aria-label="Language / Idioma"><span data-i18n="home.lang">Language</span> <button type="button" data-lang-btn="en" aria-pressed="true">EN</button> · <button type="button" data-lang-btn="es-CO" aria-pressed="false">ES-CO</button> · <button type="button" data-lang-btn="es-PR" aria-pressed="false">ES-PR</button></nav>
+<script src="/assets/lang.js"></script>
 </body>
 </html>

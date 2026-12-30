@@ -499,14 +499,15 @@ const LANG_KEY = 'nivelato-lang';
 function currentLang() {
   try {
     const saved = localStorage.getItem(LANG_KEY);
-    if (saved === 'en' || saved === 'es') return saved;
+    if (saved === 'en' || saved === 'es' || saved === 'es-CO' || saved === 'es-PR') return saved;
   } catch (e) {}
   if (FORCED_LANG) return FORCED_LANG;
   const nav = (navigator.language || 'en').toLowerCase();
-  return nav.indexOf('es') === 0 ? 'es' : 'en';
+  if (nav.indexOf('es-pr') === 0) return 'es-PR';
+  return nav.indexOf('es') === 0 ? 'es-CO' : 'en';
 }
 function applyLang(l) {
-  const dict = I18N[l] || I18N.en;
+  const dict = I18N[(l === 'es-CO' || l === 'es-PR') ? 'es' : l] || I18N.en;
   document.documentElement.lang = l;
   if (dict['meta.title']) document.title = dict['meta.title'];
   const metaDescEl = document.querySelector('meta[name="description"]');
@@ -526,8 +527,8 @@ function applyLang(l) {
 }
 document.querySelectorAll('.lang-toggle').forEach(function (b) {
   b.addEventListener('click', function () {
-    const cur = document.documentElement.lang === 'es' ? 'es' : 'en';
-    applyLang(cur === 'en' ? 'es' : 'en');
+    const cur = document.documentElement.lang;
+    applyLang(cur === 'en' ? 'es-CO' : cur === 'es-CO' ? 'es-PR' : 'en');
   });
 });
 applyLang(currentLang());
