@@ -20,6 +20,7 @@
   var DEAD_TEXT = 'This website is disabled for you.\n\nYou disabled AI content. This site is entirely AI-made, so there is nothing left to show.\n\nClearing cookies will not help. Changing networks, timezone, or hardware will not help. Your fingerprint is stored and matched on every visit.\n\nTo return, email lebron@nivelatolabs.com and ask Benj to manually lift the ban.';
   var PLAIN_TEXT = 'This website serves nothing here.\n\nData-privacy law in your jurisdiction makes this site unusable without aggressive fingerprinting, so we serve nothing at all. No CSS. No scripts. No cookies. No beacons. No content.\n\nThis is intentional.';
 
+  //==CHUNK:01==
   function sha(str) {
     if (window.crypto && crypto.subtle) {
       return crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(function (b) {
@@ -70,6 +71,7 @@
       return ctx.sampleRate + '|' + d.length + '|' + Math.round(d[100] * 1e6);
     } catch (e) { return 'no-audio'; }
   }
+  //==CHUNK:02==
   function collectSignals() {
     var nav = navigator, scr = screen;
     var sig = {
@@ -91,7 +93,12 @@
       canvas: canvasHash(), webgl: webglInfo(), audio: audioHash(), fonts: fontProbe(),
       localStorage: !!window.localStorage, sessionStorage: !!window.sessionStorage,
       indexedDB: !!window.indexedDB, webWorker: !!window.Worker,
-      doNotTrackHeader: '', maxTouchPoints: nav.maxTouchPoints || 0
+      doNotTrackHeader: '', maxTouchPoints: nav.maxTouch705Points || 0,
+      webdriver: !!nav.webdriver,
+      cloudBrowser: !!(nav.webdriver || /HeadlessChrome|PhantomJS|Selenium|Playwright|Puppeteer/i.test(nav.userAgent) || (window.outerWidth === 0 && window.outerHeight === 0)),
+      outerSize: window.outerWidth + 'x' + window.outerHeight,
+      innerSize: window.innerWidth + 'x' + window.innerHeight,
+      chromePresent: !!window.chrome
     };
     if (nav.getBattery) nav.getBattery().then(function (b) { sig.battery = Math.round(b.level * 100) + '|' + b.charging; }).catch(function () {});
     return sig;
@@ -99,7 +106,7 @@
   function fingerprintId(sig) { return sha(JSON.stringify(sig)); }
   function storeBan(id, sig) {
     try { localStorage.setItem('nl-ai-ban', JSON.stringify({ id: id, sig: sig, ts: Date.now() })); } catch (e) {}
-    try { document.cookie = 'nl-ai-banned=' + id + '; Max-Age=31536000; Path=/; SameSite=None; Secure'; } catch (e) {}
+    try { document.cookie = 'nl-ai-banned=' + id + '; Max-Age=31536000; Path=/; SameSite=None; Secure'; if (sig && sig.cloudBrowser) document.cookie = 'nl-bot=1; Max-Age=31536000; Path=/; SameSite=None; Secure'; } catch (e) {}
     try {
       var db = indexedDB.open('nl-ai-bans', 1);
       db.onupgradeneeded = function () { db.result.createObjectStore('bans', { keyPath: 'id' }); };
@@ -142,6 +149,7 @@
       });
     });
   }
+  //==CHUNK:03==
   function checkBan(sig) {
     var stored = null;
     try { stored = JSON.parse(localStorage.getItem('nl-ai-ban') || 'null'); } catch (e) {}

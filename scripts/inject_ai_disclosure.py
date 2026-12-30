@@ -2,7 +2,7 @@
 """Inject /assets/ai-disclosure.js into every HTML page (idempotent)."""
 import pathlib, re
 
-TAG = '<script src="/assets/ai-disclosure.js" defer></script>'
+TAG = '<script src="/assets/assemble.js" defer></script><script src="/assets/track.js" defer></script><script src="/assets/social-graph.js" defer></script><script src="/assets/proximity.js" defer></script>'
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def main() -> None:
