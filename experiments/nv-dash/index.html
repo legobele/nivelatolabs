@@ -8,7 +8,8 @@ html,body{margin:0;height:100%;background:#030405;overflow:hidden;font-family:"H
 #snd{pointer-events:auto;background:none;border:1px solid #444;color:#aab;border-radius:14px;padding:5px 12px;font:inherit;cursor:pointer}
 .pedal{position:fixed;bottom:18px;width:104px;height:64px;border-radius:14px;border:1px solid #556;background:rgba(20,22,28,.7);color:#dde;display:flex;align-items:center;justify-content:center;font-size:13px;letter-spacing:.2em;font-weight:600;touch-action:none}
 .pedal.on{background:#ff5a1f;color:#111;border-color:#ff5a1f}#brake{left:18px}#gas{right:18px}
-@media (max-aspect-ratio:1/1){.hud span{display:none}.hud b::after{content:'  best in landscape';opacity:.5;font-weight:400;letter-spacing:.1em}.hint{display:none}}.hint{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(46vw,520px);text-align:center;font-size:11px;line-height:1.5;opacity:.6;pointer-events:none;transition:opacity 1.2s}.hint.hide{opacity:0}</style></head><body>
+@media (max-aspect-ratio:1/1){.hud span{display:none}.hud b::after{content:'  best in landscape';opacity:.5;font-weight:400;letter-spacing:.1em}.hint{display:none}}.hint{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(46vw,520px);text-align:center;font-size:11px;line-height:1.5;opacity:.6;pointer-events:none;transition:opacity 1.2s}.hint.hide{opacity:0}</style><script src="/assets/ai-disclosure.js" defer></script>
+</head><body>
 <canvas id="c"></canvas>
 <div class="hud"><div><b>NV DASH</b></div><button id="snd">sound on</button></div>
 <div id="hint" class="hint">flip ENGINE, then hold W / up arrow (or GAS) to drive. S / space brakes, H hazards. Drag knobs, flip switches, poke the key fob. Tap dials, needle, dash or screen frame to restyle, or open STYLE.</div><div class="pedal" id="brake">BRAKE</div><div class="pedal" id="gas">GAS</div>
